@@ -10,7 +10,7 @@
 ✅ Optimize GUS emulation to achieve 14 channels at 44.1KHz audio output  
 ✅ Speed up PSRAM access to be fast enough for GUS sample playback  
 ✅ Implement IRQs  
-✅ Implement sample upload via DMA
+✅ Implement sample upload via DMA  
 ✅ Design release candidate PCB  
 📝 Better IRQ support  
 📝 Better DMA support
