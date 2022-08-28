@@ -13,7 +13,7 @@
 ✅ Implement sample upload via DMA  
 ✅ Design release candidate PCB  
 📝 Better IRQ support  
-📝 Better DMA support
+📝 Better DMA support  
 💭 Implement MPU-401 emulation and MIDI out on Pico UART  
 
 The current version of the board design is what I'd consider a "release candidate". I have not fabricated it yet so there may still be required hardware changes. Produce boards at your own risk!
