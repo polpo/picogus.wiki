@@ -12,6 +12,7 @@
 ✅ Implement IRQs  
 ✅ Implement sample upload via DMA  
 ✅ Design release candidate PCB  
+📝 Fabricate and test release candidate PCB  
 📝 Better IRQ support  
 📝 Better DMA support  
 💭 Implement MPU-401 emulation and MIDI out on Pico UART  
