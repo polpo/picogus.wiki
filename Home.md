@@ -1,4 +1,4 @@
-# Current status of PicoGUS (2022-08-28):
+# Current status of PicoGUS (2022-09-30):
 
 ✅ = done, 📝 = work in progress, 💭 = still to be done
 
