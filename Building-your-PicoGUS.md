@@ -39,7 +39,7 @@ I recommend assembling the board in this order:
 
 2. TSSOP components (U2, U3, U4). Remember to look for bridges!
 3. SOT23-5 components (U7, U9)
-4. Passives (C3-C10, R1-R4, L1, L2)
+4. Passive 0805 components (C3-C10, R1-R4, L1, L2)
 5. The power protection diode (D1)
 
    This is another component with an ambiguous footprint. The cathode of the diode, marked with a line or set of lines on the package, goes towards the top edge of the board.  
@@ -60,6 +60,8 @@ I recommend assembling the board in this order:
    ![](https://raw.githubusercontent.com/wiki/dwhinham/mt32-pi/images/gypcm5102_jumpers.png)
 
 9. Finally, the tallest components: the electrolytic capacitors (C1, C2) and the MIDI out jack (J5).
+
+   Note polarity on the capacitors. The side with the negative pin is marked with white.
 
 # Programming the Pico
 
