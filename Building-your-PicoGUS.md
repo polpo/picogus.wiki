@@ -32,41 +32,42 @@ An interactive BOM to help you locate components during assembly is available at
 
 I recommend assembling the board in this order:
 
-1. SOIC components (U5, U6). This should prepare you a bit mentally and pysically for the TSSOPs that come next...
+1. SOIC components (U5, U6, U8). This should prepare you a bit mentally and pysically for the TSSOPs that come next...
 
    Watch out for component orientation – the footprints I used have relatively subtle indication for where pin 1 is. Look for the longer line.  
    ![image](https://user-images.githubusercontent.com/1544908/197692117-27896128-694d-4e43-8e2c-1d5574b2c26d.png)
 
 2. TSSOP components (U2, U3, U4). Remember to look for bridges!
-3. Passives (C3-C10, R1-R4, L1, L2)
-4. The power protection diode (D1)
+3. SOT23-5 components (U7, U9)
+4. Passives (C3-C10, R1-R4, L1, L2)
+5. The power protection diode (D1)
 
    This is another component with an ambiguous footprint. The cathode of the diode, marked with a line or set of lines on the package, goes towards the top edge of the board.  
    ![diode](https://user-images.githubusercontent.com/1544908/197692729-c198aa76-f86e-4c6f-af2d-e8c33f719e18.jpg)
 
-5. The Raspberry Pi Pico (U1)
+6. The Raspberry Pi Pico (U1)
 
    There are several ways to mount the Pico. The easiest is to surface mount the Pico by directly soldering the castellated edges (remember to use flux). Pin headers are also an option. This is what I use to allow for easy attachment of logic probes. If you wish to reuse your Pico for other projects or are using a Pico H that already has headers on it, pin sockets are also an option.
 
-6. Headers for the IRQ/DMA jumpers, UART TX, and I2S_DAC (J1, J6, I2S_DAC)
+7. Headers for the IRQ/DMA jumpers, UART TX, and I2S_DAC (J1, J6, I2S_DAC)
 
    For the I2S_DAC component, headers for the 6 pins along the bottom are required, along with 4 for reinforcement on the top left side. You can see the headers in the fully assembled board here:  
    ![i2s_dac](https://user-images.githubusercontent.com/1544908/197693199-2a918da6-d6c1-4928-a7b1-69ec8853b749.jpg)
 
-7. Solder the I2S_DAC module onto its headers
+8. Solder the I2S_DAC module onto its headers
 
    Before soldering it onto its headers, check that the GY-PCM5102 DAC module has its solder jumpers on its bottom set correctly. Most come with the proper setting but some testers have gotten DAC modules with no jumpers set. Refer to this image for the proper settings (1 = L, 2 = L, 3 = H, 4 = L):
    ![](https://raw.githubusercontent.com/wiki/dwhinham/mt32-pi/images/gypcm5102_jumpers.png)
 
-7. Finally, the tallest components: the electrolytic capacitors (C1, C2) and the MIDI out jack (J5).
+9. Finally, the tallest components: the electrolytic capacitors (C1, C2) and the MIDI out jack (J5).
 
 # Programming the Pico
 
-Download the latest software release at https://github.com/polpo/picogus/releases. Note that on the current hardware revision, the RESET line on the ISA connector will be floating if the card is out of a machine, which can prevent the Pico from running. You can either program the Pico before mounting it on the PicoGUS board, or after assembly by temporarily connecting the RESET line on the PicoGUS to ground. Conveniently, RESET and ground are adjacent to each other on the ISA bus breakout footprint, circled below. If you don't need to use the ISA breakout for debugging purposes, you can add a jumper across these pins to make programming easier.
+Note that on the current hardware revision, the RESET line on the ISA connector will be floating if the card is out of a machine, which can prevent the Pico from running. You can either program the Pico before mounting it on the PicoGUS board, or after assembly by temporarily connecting the RESET line on the PicoGUS to ground during programming. Conveniently, RESET and ground are adjacent to each other on the ISA bus breakout footprint, circled below. They can be connected with a small wire or resistor, or you can add a jumper header across these pins that can be connected to make programming easier.
 
 ![reset](https://user-images.githubusercontent.com/1544908/197694376-1f4b9ff7-45a9-48e8-8c7f-da72f6ea2886.jpg)
 
-The `picogus.u2f` file can be programmed by holding down the BOOTSEL button on the Pico while connecting it to a computer with a micro USB cable. Copy the `picogus.u2f` file to the drive that appears on your computer, which will self-eject once the file is copied.
+Download the latest software release at https://github.com/polpo/picogus/releases. The `picogus.u2f` file can be programmed by holding down the BOOTSEL button on the Pico while connecting it to a computer with a micro USB cable. Copy the `picogus.u2f` file to the drive that appears on your computer, which will self-eject once the file is copied.
 
 # Using your PicoGUS
 
