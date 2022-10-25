@@ -12,7 +12,9 @@ JLCPCB also offers very reasonably priced assembly services, with parts sourced 
 
 # BOM (bill of materials)
 
-See the `hw/bom.csv` which has part numbers for both Digi-Key and Mouser. For many of the parts, the manufacturer doesn't matter and can be substituted, but for the 74CB3T parts, they are only made by TI. Also for your convenience, here are projects ready to be added to cart and checked out:
+See the `hw/bom.csv` which has part numbers for both Digi-Key and Mouser. For many of the parts, the manufacturer doesn't matter and can be substituted, but for the 74CB3T parts, they are only made by TI. In a pinch, U2 can be substituted with an 74LVC244 part. It theoretically has different timing than the mux chips but I have tested it with no perfomance difference.
+
+For your convenience, here are projects ready to be added to cart and checked out:
 
 * [Mouser project](https://www.mouser.com/ProjectManager/ProjectDetail.aspx?AccessID=ce31b622e2) - Note that the card bracket in this project which has a rectangular cutout for the audio and MIDI connectors is low in stock and will likely run out soon.
 * [Digi-Key cart](https://www.digikey.com/short/4284mq1z) – Note that Digi-Key does not have a PSRAM chip in stock with the necessary speed. This cart has an Adafruit supplied part that should work, but has been out of stock forever. Feel free to remove it before checking out and source the PSRAM chip elsewhere. Also, the card bracket in this cart is the version with no holes. You will have to drill holes if you wish to use this bracket.
