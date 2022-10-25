@@ -32,7 +32,7 @@ An interactive BOM to help you locate components during assembly is available at
 
 I recommend assembling the board in this order:
 
-1. SOIC components (U5, U6, U8). This should prepare you a bit mentally and pysically for the TSSOPs that come next...
+1. SOIC components (U5, U6, U8). This should prepare you a bit mentally and physically for the TSSOPs that come next...
 
    Watch out for component orientation – the footprints I used have relatively subtle indication for where pin 1 is. Look for the longer line.  
    ![image](https://user-images.githubusercontent.com/1544908/197692117-27896128-694d-4e43-8e2c-1d5574b2c26d.png)
