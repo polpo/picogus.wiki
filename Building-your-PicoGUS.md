@@ -1,0 +1,71 @@
+**DISCLAIMER:** this project is in beta status! Please look at the [[Compatibility list]] to see how well the PicoGUS runs on various DOS programs. While I am developing the firmware to improve compatibility, this may be as good as things get with this version of the hardware! A new hardware revision or revisions may come in the future. That being said, this is an open source project and I am working out in the open. I don't want to stop people from building their own PicoGUS and enjoying what it has to offer today. If you want to make and use a PicoGUS with everything above in mind, here's a guide.
+
+# Getting a PCB
+
+Upload a zip of the `hw/gerbers` directory to your favorite PCB fabricator. The design rules are to JLCPCB's 2-layer PCB service standards, and should also be handled by almost any good-quality PCB house.
+
+Specs I've built my prototypes with at JLCPCB:
+* Soldermask: red (the original Gravis Ultrasound was red, after all!)
+* Surface finish: HASL w/ lead. I've heard both ways about whether HASL or ENIG card edge connectors last longer. ENIG won't corrode, but is an extremely thin surface. HASL is thicker and can possibly take more wear. Both aren't as good as hard gold, which is not an option at JLCPCB, and is expensive at fabricators that do offer it like PCBWay.
+
+JLCPCB also offers very reasonably priced assembly services, with parts sourced from LCSC. Once an absolute final board design is ready, I will create appropriate BOM and assembly files ready for upload to JLCPCB.
+
+# BOM (bill of materials)
+
+See the `hw/bom.csv` which has part numbers for both Digi-Key and Mouser. For many of the parts, the manufacturer doesn't matter and can be substituted, but for the 74CB3T parts, they are only made by TI. Also for your convenience, here are projects ready to be added to cart and checked out:
+
+* [Mouser project](https://www.mouser.com/ProjectManager/ProjectDetail.aspx?AccessID=ce31b622e2) - Note that the card bracket in this project which has a rectangular cutout for the audio and MIDI connectors is low in stock and will likely run out soon.
+* [Digi-Key cart](https://www.digikey.com/short/qh7cf247) – Note that Digi-Key does not have a PSRAM chip in stock with the necessary speed. This cart has an Adafruit supplied part that should work, but has been out of stock forever. Feel free to remove it before checking out and source the PSRAM chip elsewhere. Also, the card bracket in this cart is the version with no holes. You will have to drill holes if you wish to use this bracket.
+
+One part not available in from Digi-Key or Mouser is the GY-PCM5102 DAC board. Search Amazon or Aliexpress for this part number, or use the following affiliate links which should have good availability from reputable sellers. I have used both of the boards from these links successfully. If you order from the links I will get a cut of few cents.
+
+* [GY-PCM5102 on Amazon](https://amzn.to/3f4SKn9)
+* [GY-PCM5102 on AliExpress](https://s.click.aliexpress.com/e/_DFdpe83)
+
+# Assembling the PicoGUS
+
+The PicoGUS uses mostly surface-mount components. The TSSOP components (U2, U3, U4) are quite fine pitched but with care can be hand-soldered. Just use plenty of good quality flux and a small amount of solder, using a drag soldering technique. Be careful of solder bridges, which I've experienced hiding out under the TSSOP legs. Inspecting your solder joints with a strong magnifier or microscope is a very good idea.
+
+## Assembly order
+
+I recommend assembling the board in this order:
+
+1. SOIC components. This should prepare you a bit for the TSSOPs that come next...
+
+   Watch out for component orientation – the footprints I used have relatively subtle indication for where pin 1 is. Look for the longer line.  
+   ![image](https://user-images.githubusercontent.com/1544908/197692117-27896128-694d-4e43-8e2c-1d5574b2c26d.png)
+
+2. TSSOP components. Remember to look for bridges!
+3. Passives (C?, R?, L?)
+4. The power protection diode (D1)
+
+   This is another component with an ambiguous footprint. The cathode of the diode, marked with a line or set of lines on the package, goes towards the top edge of the board.  
+   ![diode](https://user-images.githubusercontent.com/1544908/197692729-c198aa76-f86e-4c6f-af2d-e8c33f719e18.jpg)
+
+5. The Raspberry Pi Pico
+
+   There are several ways to mount the Pico. The easiest is to surface mount the Pico by directly soldering the castellated edges (remember to use flux). Pin headers are also an option. This is what I use to allow for easy attachment of logic probes. If you wish to reuse your Pico for other projects or are using a Pico H that already has headers on it, pin sockets are also an option.
+
+6. Headers for the IRQ/DMA jumpers, UART TX, and I2S_DAC
+
+   For the I2S_DAC component, headers for the 6 pins along the bottom are required, along with 4 for reinforcement on the top left side. You can see the headers in the fully assembled board here:  
+   ![i2s_dac](https://user-images.githubusercontent.com/1544908/197693199-2a918da6-d6c1-4928-a7b1-69ec8853b749.jpg)
+
+7. The I2S_DAC component itself
+
+   Note that the GY-PCM5102 DAC module needs the solder bridges on its bottom to be set correctly. Most come with the proper setting but some testers have gotten DAC modules with no bridges set. Refer to this image for the proper settings (1 = L, 2 = L, 3 = H, 4 = L):
+   ![](https://raw.githubusercontent.com/wiki/dwhinham/mt32-pi/images/gypcm5102_jumpers.png)
+
+7. Tall components like the electrolytic capacitors and the MIDI out jack.
+
+# Programming the Pico
+
+Download the latest software release at https://github.com/polpo/picogus/releases. Note that on the current hardware revision, the RESET line on the ISA connector will be floating if the card is out of a machine. You can either program the Pico before assembly, or after assembly by bridging the RESET line on the PicoGUS to ground. Conveniently, RESET and ground are adjacent to each other on the ISA bus breakout footprint, circled here:
+
+![reset](https://user-images.githubusercontent.com/1544908/197694376-1f4b9ff7-45a9-48e8-8c7f-da72f6ea2886.jpg)
+
+The `picogus.u2f` file can be programmed by holding down the BOOTSEL button on the Pico while connecting it to a computer with a micro USB cable. Copy the `picogus.u2f` file to the drive that appears on your computer, which will self-eject once the file is copied.
+
+# Using your PicoGUS
+
+Now that you've made and programmed your PicoGUS, now is the time to use it! Refer to the [[Configuring and using your PicoGUS]] page for instructions.
