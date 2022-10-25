@@ -6,7 +6,7 @@ Choose a free IRQ and DMA on your system. Note that a single jumper sets the IRQ
 
 # Set the ULTRASND environment variable
 
-Set the ULTRASND environment variable by placing the following in your `autoexec.bat` or temporarily on the DOS prompt, where `x` is the configured DMA and `y` is the IRQ. Note that the released firmware for PicoGUS is currently set to 240. Alternate builds for different ports will be made available in the future.
+Set the ULTRASND environment variable by placing the following in your `autoexec.bat` or temporarily on the DOS prompt, where `x` is the configured DMA and `y` is the IRQ. Note that the released firmware for PicoGUS is currently set to port 240. Alternate builds for different ports will be made available in the future.
 
 `SET ULTRASND=240,x,x,y,y`
 
