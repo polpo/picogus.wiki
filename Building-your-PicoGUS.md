@@ -65,7 +65,7 @@ I recommend assembling the board in this order:
 
 # Programming the Pico
 
-Note that on the current hardware revision, the RESET line on the ISA connector will be floating if the card is out of a machine, which can prevent the Pico from running. You can either program the Pico before mounting it on the PicoGUS board, or after assembly by temporarily connecting the RESET line on the PicoGUS to ground during programming. Conveniently, RESET and ground are adjacent to each other on the ISA bus breakout footprint, circled below. They can be connected with a small wire or resistor, or you can add a jumper header across these pins that can be connected to make programming easier.
+Note that on the current hardware revision, the RESET line on the ISA connector will be floating if the card is out of a machine, which can prevent the Pico from running and being put in programming mode. You can either program the Pico before mounting it on the PicoGUS board, or after assembly by temporarily connecting the RESET line on the PicoGUS to ground during programming. Conveniently, RESET and ground are adjacent to each other on the ISA bus breakout footprint, circled below. They can be connected with a small wire or resistor, or you can add a jumper header across these pins that can be connected to make programming easier.
 
 ![reset](https://user-images.githubusercontent.com/1544908/197694376-1f4b9ff7-45a9-48e8-8c7f-da72f6ea2886.jpg)
 
