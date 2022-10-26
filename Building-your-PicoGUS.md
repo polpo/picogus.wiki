@@ -19,7 +19,7 @@ For your convenience, here are projects ready to be added to cart and checked ou
 * [Mouser project](https://www.mouser.com/ProjectManager/ProjectDetail.aspx?AccessID=ce31b622e2) - Note that the card bracket in this project which has a rectangular cutout for the audio and MIDI connectors is low in stock and will likely run out soon.
 * [Digi-Key cart](https://www.digikey.com/short/zvjzmtdt) – Note that Digi-Key does not have a PSRAM chip in stock with the necessary speed. This cart has an Adafruit supplied part that should work, but has been out of stock forever. Feel free to remove it before checking out and source the PSRAM chip elsewhere. Also, the card bracket in this cart is the version with no holes. You will have to drill holes if you wish to use this bracket.
 
-One part not available in from Digi-Key or Mouser is the GY-PCM5102 DAC board. Search Amazon or Aliexpress for this part number, or use the following affiliate links which should have good availability from reputable sellers. I have used both of the boards from these links successfully. If you order from the links I will get a cut of few cents.
+One part not available in from Digi-Key or Mouser is the GY-PCM5102 DAC board. Search Amazon, eBay, or Aliexpress for this part number, or use the following affiliate links which should have good availability from reputable sellers. I have used both of the boards from these links successfully. If you order from the links I will get a cut of few cents.
 
 * [GY-PCM5102 on Amazon](https://amzn.to/3f4SKn9)
 * [GY-PCM5102 on AliExpress](https://s.click.aliexpress.com/e/_DFdpe83)
