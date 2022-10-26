@@ -56,6 +56,8 @@ Key:
 
 # Games
 
+Many games use DMA for sample upload and/or streaming audio playback so are not expected to work currently. Tread carefully!
+
 | Status | Name | Notes |
 |---|---|---|
 | 🟢 | Xixit | |
