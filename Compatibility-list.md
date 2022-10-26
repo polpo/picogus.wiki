@@ -1,3 +1,5 @@
+Want to add a compatibility report to this list? Please [open an issue](https://github.com/polpo/picogus/issues/new).
+
 Key:
 🟢 - Perfect
 ⚠️ - Works with issues
