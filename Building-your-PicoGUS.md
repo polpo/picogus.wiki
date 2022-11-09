@@ -17,7 +17,7 @@ See the [`hw/bom.csv`](https://github.com/polpo/picogus/blob/main/hw/bom.csv) fi
 For your convenience, here are projects ready to be added to cart and checked out:
 
 * [Mouser project](https://www.mouser.com/ProjectManager/ProjectDetail.aspx?AccessID=ce31b622e2)
-* [Digi-Key cart](https://www.digikey.com/short/zvjzmtdt) – Note that Digi-Key does not have a PSRAM chip in stock with the necessary speed. This cart has an Adafruit supplied part that should work, but has been out of stock forever. Feel free to remove it before checking out and source the PSRAM chip elsewhere.
+* [Digi-Key cart](https://www.digikey.com/short/z4p43t7m) – Note that Digi-Key does not have a PSRAM chip in stock with the necessary speed. This cart has an Adafruit supplied part that should work, but has been out of stock forever. Feel free to remove it before checking out and source the PSRAM chip elsewhere.
 
 One part not available in from Digi-Key or Mouser is the GY-PCM5102 DAC board. Search Amazon, eBay, or Aliexpress for this part number, or use the following affiliate links which should have good availability from reputable sellers. I have used both of the boards from these links successfully. If you order from the links I will get a cut of few cents.
 
