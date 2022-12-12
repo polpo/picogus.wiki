@@ -1,4 +1,4 @@
-# Current status of PicoGUS (2022-09-30):
+# Current status of PicoGUS (2022-12-11, Firmware v0.1.0):
 
 ✅ = done, 📝 = work in progress, 💭 = still to be done
 
@@ -12,12 +12,13 @@
 ✅ Implement IRQs  
 ✅ Implement sample upload via DMA  
 ✅ Design release candidate PCB  
-📝 Fabricate and test release candidate PCB  
-📝 Better IRQ support  
+✅ Fabricate and test release candidate PCB  
+✅ Complete AdLib support  
+✅ Better IRQ support  
 📝 Better DMA support  
 📝 Implement MPU-401 emulation and MIDI out on Pico UART  
 
-The current version of the board design is what I'd consider a "release candidate". I have not fabricated it yet so there may still be required hardware changes. Produce boards at your own risk!
+The current version of the board design is what I'd consider a "beta". I have fabricated it and have done quite a bit of testing on it. However, produce boards at your own risk!
 
 ## Compatibility
 
