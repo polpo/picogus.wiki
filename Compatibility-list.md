@@ -57,6 +57,7 @@ Key:
 | ⚠️ | Second Reality by Future Crew | clicks and pops in the audio, not all the time |
 | ⚠️ | The Secret Life of Mr. Black by Orange | Run `PGUSINIT /a 256` before running demo |
 | 🛑 | Babylon by Psychic Monks | no sound or playback occurs with samples already in RAM |
+| 🛑 | Not Foolish 2 by Green Grapes | Freezes at beginning of demo |
 | 🛑 | Stars by Nooon | Worked on prototype PicoGUS hardware |
 | 🛑 | te-2rb by tpolm | no sound |
 
