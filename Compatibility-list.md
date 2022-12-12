@@ -5,39 +5,61 @@ Key:
 ⚠️ - Works with issues
 🛑 - Does not work at all
 
+**Compatibility as of firmware v0.1.0**
+
 # Demos
 
 | Status | Name | Notes |
 |---|---|---|
-| 🟢 | Crystal Dream II by Triton | Some reports of freezing |
+| 🟢 | 303 by Acme | sound glitch at beginning of demo, same behavior with real GUS |
+| 🟢 | Aquaphobia by RealTech | |
+| 🟢 | Astral Blur by The Black Lotus | |
+| 🟢 | Bomb by Impact Studios | |
+| 🟢 | Boost by Doomsday | |
+| 🟢 | Caero by Plant and EMF | |
+| 🟢 | Contrast by Oxygene | |
+| 🟢 | Crystal Dream II by Triton | Some reports of freezing - maybe fixed by FW v0.1.0? |
+| 🟢 | DX Project by RealTech | |
+| 🟢 | Deesbab by Orange | |
+| 🟢 | Facts of Life (House part) by Witan | |
+| 🟢 | Fluid Motion by Valhalla | |
+| 🟢 | Genocyd by GMF | |
 | 🟢 | Headache by Psychic Link | |
+| 🟢 | Heartquake by Iguana | |
+| 🟢 | Jizz by The Black Lotus | |
 | 🟢 | Juice by Psychic Link | |
+| 🟢 | Lasse Reinbøng by Cubic Team & $eeN | |
+| 🟢 | Legend by Impact Studios | |
+| 🟢 | Machines of Madness by Cubic Team | |
+| 🟢 | Megablast by Orange | |
+| 🟢 | Mindtrap by Trauma | |
+| 🟢 | My Summer Demo by Byterapers | |
 | 🟢 | Paper by Psychic Link | |
 | 🟢 | Robot by Orange | |
-| 🟢 | Legend by Impact Studios | |
-| 🟢 | Verses by EMF | |
-| 🟢 | 303 by Acme | sound glitch at beginning of demo, same behavior with real GUS |
-| 🟢 | Facts of Life (House part) by Witan | |
-| 🟢 | bakkslide 7 by Hellcore & Omnicolour | |
-| 🟢 | cöncept by Ümlaüt Design | |
-| 🟢 | Bomb by Impact Studios | |
-| 🟢 | Xtal by Complex | |
-| 🟢 | Deesbab by Orange | |
-| 🟢 | The Secret Life of Mr. Black by Orange | |
-| 🟢 | Megablast by Orange | |
+| 🟢 | Robotnik by Rage | |
+| 🟢 | Solstice by Valhalla | |
+| 🟢 | Stash by The Black Lotus | |
+| 🟢 | Sunflower by Pulse | |
 | 🟢 | Super Television by Orange | |
+| 🟢 | Television by Orange | Hangs on title screen or transition after credits |
 | 🟢 | Transgression 2 by MFX | |
 | 🟢 | Unreal by Future Crew | |
-| 🟢 | Astral Blur by The Black Lotus | |
-| ⚠️ | Dope by Complex | audio playback randomly hangs during demo |
+| 🟢 | Verses by EMF | |
+| 🟢 | X14 by Orange | |
+| 🟢 | Xtal by Complex | |
+| 🟢 | bakkslide 7 by Hellcore & Omnicolour | |
+| 🟢 | cöncept by Ümlaüt Design | |
+| ⚠️ | Aeon Drift by Disaster Area | Run `PGUSINIT /a 256` before running demo, still has audio glitches|
+| ⚠️ | Disgust by Camorra | Credits at the end have strange timing |
+| ⚠️ | Dope by Complex | Run `PGUSINIT /a 8` before running demo |
 | ⚠️ | Inside by CNCD | DMA sample upload must be disabled by running setup.exe, otherwise plays perfectly |
+| ⚠️ | Pump by Iguana | Hangs in the middle |
 | ⚠️ | Second Reality by Future Crew | clicks and pops in the audio, not all the time |
-| ⚠️ | Television by Orange | Hangs on title screen or transition after credits |
-| 🛑 | Stars by Nooon | Worked on prototype PicoGUS hardware |
+| ⚠️ | The Secret Life of Mr. Black by Orange | Run `PGUSINIT /a 256` before running demo |
 | 🛑 | Babylon by Psychic Monks | no sound or playback occurs with samples already in RAM |
-| 🛑 | Sea Robot of Love by Orange | hangs at beginning of demo |
-| 🛑 | X14 by Orange | hangs at beginning of demo |
+| 🛑 | Stars by Nooon | Worked on prototype PicoGUS hardware |
 | 🛑 | te-2rb by tpolm | no sound |
+
 
 # Trackers
 
