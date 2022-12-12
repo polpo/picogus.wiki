@@ -77,7 +77,9 @@ Note that on the current hardware revision, the RESET line on the ISA connector 
 
 ![reset](https://user-images.githubusercontent.com/1544908/197694376-1f4b9ff7-45a9-48e8-8c7f-da72f6ea2886.jpg)
 
-Download the latest software release at https://github.com/polpo/picogus/releases. The `picogus.uf2` file can be programmed by holding down the BOOTSEL button on the Pico while connecting it to a computer with a micro USB cable. Copy the `picogus.uf2` file to the drive that appears on your computer, which will self-eject once the file is copied.
+Download the latest software release at https://github.com/polpo/picogus/releases. The `picogus-gus.uf2` file can be programmed by holding down the BOOTSEL button on the Pico while connecting it to a computer with a micro USB cable. Copy the `picogus-gus.uf2` file to the drive that appears on your computer, which will self-eject once the file is copied.
+
+`picogus-adlib.uf2` for AdLib emulation and `picogus-mpu401.uf2` for MPU-401 emulation are also available to try out, but they are not as well tested.
 
 # Using your PicoGUS
 
