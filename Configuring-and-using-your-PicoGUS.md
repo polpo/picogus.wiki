@@ -18,11 +18,11 @@ Set the ULTRASND environment variable by placing the following in your `autoexec
 
 The software release archive available at https://github.com/polpo/picogus/releases includes the PGUSINIT.EXE program which will detect and initialize the PicoGUS. If running it reports success, your PicoGUS is working!
 
-In the future, PGUSINIT.EXE will have options to enable/disable certain features in the firmware to work around compatibility issues, etc.
+PGUSINIT.EXE has an option, `/a n` to set the audio rendering buffer size. Tweaking this value may help with freezes or audio glitches in some programs.
 
 On a real GUS, you'd run ULTRINIT.EXE to initialize the card. Some versions of ULTRINIT do run on the PicoGUS, but I strongly recommend using PGUSINIT instead.
 
-#$ Run some GUS software!
+## Run some GUS software!
 
 Pick a program from the [[Compatibility list]] page to run to put your PicoGUS through its paces!
 
