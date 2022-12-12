@@ -41,7 +41,7 @@ Key:
 | 🟢 | Stash by The Black Lotus | |
 | 🟢 | Sunflower by Pulse | |
 | 🟢 | Super Television by Orange | |
-| 🟢 | Television by Orange | Hangs on title screen or transition after credits |
+| 🟢 | Television by Orange | |
 | 🟢 | Transgression 2 by MFX | |
 | 🟢 | Unreal by Future Crew | |
 | 🟢 | Verses by EMF | |
