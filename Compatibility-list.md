@@ -35,6 +35,7 @@ Key:
 | 🟢 | Mindtrap by Trauma | |
 | 🟢 | My Summer Demo by Byterapers | |
 | 🟢 | Paper by Psychic Link | |
+| 🟢 | Pump by Iguana | |
 | 🟢 | Robot by Orange | |
 | 🟢 | Robotnik by Rage | |
 | 🟢 | Solstice by Valhalla | |
@@ -53,7 +54,6 @@ Key:
 | ⚠️ | Disgust by Camorra | Credits at the end have strange timing |
 | ⚠️ | Dope by Complex | Run `PGUSINIT /a 8` before running demo |
 | ⚠️ | Inside by CNCD | DMA sample upload must be disabled by running setup.exe, otherwise plays perfectly |
-| ⚠️ | Pump by Iguana | Hangs in the middle |
 | ⚠️ | Second Reality by Future Crew | clicks and pops in the audio, not all the time |
 | ⚠️ | The Secret Life of Mr. Black by Orange | Run `PGUSINIT /a 256` before running demo |
 | 🛑 | Babylon by Psychic Monks | no sound or playback occurs with samples already in RAM |
