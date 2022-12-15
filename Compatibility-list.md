@@ -5,13 +5,14 @@ Key:
 ⚠️ - Works with issues
 🛑 - Does not work at all
 
-**Compatibility as of firmware v0.1.0**
+**Compatibility as of firmware v0.2.0**
 
 # Demos
 
 | Status | Name | Notes |
 |---|---|---|
 | 🟢 | 303 by Acme | sound glitch at beginning of demo, same behavior with real GUS |
+| 🟢 | Aeon Drift by Disaster Area | |
 | 🟢 | Aquaphobia by RealTech | |
 | 🟢 | Astral Blur by The Black Lotus | |
 | 🟢 | Bomb by Impact Studios | |
@@ -50,16 +51,16 @@ Key:
 | 🟢 | Xtal by Complex | |
 | 🟢 | bakkslide 7 by Hellcore & Omnicolour | |
 | 🟢 | cöncept by Ümlaüt Design | |
-| ⚠️ | Aeon Drift by Disaster Area | Run `PGUSINIT /a 256` before running demo, still has audio glitches|
 | ⚠️ | Disgust by Camorra | Credits at the end have strange timing |
-| ⚠️ | Dope by Complex | Run `PGUSINIT /a 8` before running demo |
+| ⚠️ | Dope by Complex | Run `PGUSINIT /a 8` before running demo if audio hangs during playback |
 | ⚠️ | Inside by CNCD | DMA sample upload must be disabled by running setup.exe, otherwise plays perfectly |
 | ⚠️ | Second Reality by Future Crew | clicks and pops in the audio, not all the time |
 | ⚠️ | The Secret Life of Mr. Black by Orange | Run `PGUSINIT /a 256` before running demo |
 | 🛑 | Babylon by Psychic Monks | no sound or playback occurs with samples already in RAM |
 | 🛑 | Not Foolish 2 by Green Grapes | Freezes at beginning of demo |
-| 🛑 | Stars by Nooon | Worked on prototype PicoGUS hardware |
-| 🛑 | te-2rb by tpolm | no sound |
+| 🛑 | Stars by Nooon | Uses DMA, but worked on prototype PicoGUS hardware |
+| 🛑 | State of Mind by Bomb | Uses DMA for audio streaming |
+| 🛑 | te-2rb by tpolm | No sound, gets stuck at beginning of demo |
 
 
 # Trackers
@@ -79,12 +80,14 @@ Key:
 
 # Games
 
-Many games use DMA for sample upload and/or streaming audio playback so are not expected to work currently. Tread carefully!
+Many games use DMA for sample upload and/or streaming audio playback so are not expected to work 100% currently. Tread carefully!
 
 | Status | Name | Notes |
 |---|---|---|
-| 🟢 | Xixit | |
+| 🟢 | Epic Pinball | |
 | 🟢 | Jazz Jackrabbit | |
+| 🟢 | Xixit | |
+| ⚠️ | Star Control II | DMA sample upload works, kind of. Glitches in samples |
 | 🛑 | Doom | Fails with message: `Dude.  The GUS ain't responding.` | 
 
 # Utilities
