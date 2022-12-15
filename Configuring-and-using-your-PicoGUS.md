@@ -6,13 +6,13 @@ Choose a free IRQ and DMA on your system. A single jumper sets the IRQ, and two 
 
 # GUS Emulation
 
-When the PicoGUS is loaded with the picogus-gus.uf2 firmware, it is in GUS emulation mode. This is the most-developed emulation on the PicoGUS.
+When the PicoGUS is loaded with the picogus-gus_220.uf2, picogus-gus_240.uf2, or picogus-gus_260.uf2 firmware, it is in GUS emulation mode. This is the most-developed emulation on the PicoGUS.
 
 ## Set the ULTRASND environment variable
 
-Set the ULTRASND environment variable by placing the following in your `autoexec.bat` or temporarily on the DOS prompt, where `x` is the configured DMA and `y` is the IRQ. Note that the released firmware for PicoGUS is currently set to port 240. Alternate builds for different ports will be made available in the future.
+Set the ULTRASND environment variable by placing the following in your `autoexec.bat` or temporarily on the DOS prompt, where `x` is the GUS port, `y` the configured DMA, and `z` is the IRQ. Depending on the firmware loaded on your PicoGUS, it will be on port 220, 240, or 260.
 
-`SET ULTRASND=240,x,x,y,y`
+`SET ULTRASND=x,y,y,z,z`
 
 ## Run PGUSINIT.EXE
 
