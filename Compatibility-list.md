@@ -41,6 +41,7 @@ Key:
 | 🟢 | Pump by Iguana | |
 | 🟢 | Robot by Orange | |
 | 🟢 | Robotnik by Rage | |
+| 🟢 | The Secret Life of Mr. Black by Orange | |
 | 🟢 | Solstice by Valhalla | |
 | 🟢 | Stars by Nooon | Uses DMA, but worked on prototype PicoGUS hardware |
 | 🟢 | Stash by The Black Lotus | |
@@ -58,7 +59,6 @@ Key:
 | ⚠️ | Dope by Complex | Run `PGUSINIT /a 8` before running demo if audio hangs during playback |
 | ⚠️ | Inside by CNCD | DMA sample upload must be disabled by running setup.exe, otherwise plays perfectly |
 | ⚠️ | Second Reality by Future Crew | clicks and pops in the audio, not all the time |
-| ⚠️ | The Secret Life of Mr. Black by Orange | Run `PGUSINIT /a 256` before running demo |
 | 🛑 | Babylon by Psychic Monks | no sound or playback occurs with samples already in RAM |
 | 🛑 | Not Foolish 2 by Green Grapes | Freezes at beginning of demo |
 | 🛑 | te-2rb by tpolm | No sound, gets stuck at beginning of demo |
@@ -85,13 +85,13 @@ Many games use DMA for sample upload and/or streaming audio playback so are not 
 
 | Status | Name | Notes |
 |---|---|---|
-| 🟢 | Doom | Run `pgusinit /d 10` before playing |
+| 🟢 | Doom | Run `pgusinit /d 12` before playing |
 | 🟢 | Epic Pinball | |
 | 🟢 | Jazz Jackrabbit | |
 | 🟢 | Star Control II | |
 | 🟢 | Xixit | |
-| ⚠️ | Duke Nukem 3D | Run `pgusinit /d 10` before playing. Glitches in audio and crashing | 
-| ⚠️ | Tyrian 2000 | Run `pgusinit /d 10` before playing. Music and SFX play in setup but not in the game | 
+| ⚠️ | Duke Nukem 3D | Run `pgusinit /d 12` before playing. Glitches in audio and crashing | 
+| ⚠️ | Tyrian 2000 | Run `pgusinit /d 12` before playing. Music and SFX play in setup but not in the game | 
 
 ## Utilities
 
