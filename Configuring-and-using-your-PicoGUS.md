@@ -36,7 +36,7 @@ When the PicoGUS is loaded with the pg-adlib.uf2 firmware, it is in AdLib emulat
 
 When the PicoGUS is loaded with the pg-mpu.uf2 firmware, it is in MPU-401 emulation mode. Intelligent mode for most titles is supported, and UART mode should work everywhere.
 
-The upper 3.5mm jack on the PicoGUS is the MIDI output port. This port uses the MIDI TRS "Type A" standard. Cables to this standard have the following wiring:
+The upper 3.5mm jack on the PicoGUS is the MIDI output port. This port uses the [MIDI TRS "Type A" standard](https://minimidi.world/) (note that the TRS cables that come with the Orpheus and PCMIDI cards from [PCMIDI.eu](https://pcmidi.eu) are "Type B" and will _not_ work on PicoGUS). Cables to the "Type A" standard have the following wiring:
 
 <img width="1050" alt="midi-trs" src="https://user-images.githubusercontent.com/1544908/206978489-8854036b-ce30-40fe-8d57-2d3fdd56a7a9.png">
 
