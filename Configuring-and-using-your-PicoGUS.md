@@ -6,11 +6,11 @@ Choose a free IRQ and DMA on your system. A single jumper sets the IRQ, and two 
 
 # GUS Emulation
 
-When the PicoGUS is loaded with the picogus-gus_220.uf2, picogus-gus_240.uf2, or picogus-gus_260.uf2 firmware, it is in GUS emulation mode. This is the most-developed emulation on the PicoGUS.
+When the PicoGUS is loaded with the pg-gus.uf2 firmware, it is in GUS emulation mode. This is the most-developed emulation on the PicoGUS.
 
 ## Set the ULTRASND environment variable
 
-Set the ULTRASND environment variable by placing the following in your `autoexec.bat` or temporarily on the DOS prompt, where `x` is the GUS port, `y` the configured DMA, and `z` is the IRQ. Depending on the firmware loaded on your PicoGUS, it will be on port 220, 240, or 260.
+Set the ULTRASND environment variable by placing the following in your `autoexec.bat` or temporarily on the DOS prompt, where `x` is the GUS port, `y` the configured DMA, and `z` is the IRQ. Recommended settings are port 240, DMA 1, and IRQ 5. The PicoGUS will be configured to run on the port specified in ULTRASND, but the DMA and IRQ must reflect what the jumper settings are.
 
 `SET ULTRASND=x,y,y,z,z`
 
@@ -30,14 +30,14 @@ Some software needs the GUS software installed for MIDI patches, typically games
 
 # AdLib emulation
 
-When the PicoGUS is loaded with the picogus-adlib.uf2 firmware, it is in AdLib emulation mode. The AdLib port is hard coded to 388h, the standard AdLib port. Most AdLib software will run. Accuracy is not perfect, but is better than SBOS... 😉
+When the PicoGUS is loaded with the pg-adlib.uf2 firmware, it is in AdLib emulation mode. Most AdLib software will run. Accuracy is not perfect, but is much better than SBOS... 😉
 
 # MPU-401 emulation
 
-When the PicoGUS is loaded with the picogus-mpu401.uf2 firmware, it is in MPU-401 emulation mode. This is only the result of about one night of work, so don't expect much. However, with some more work this should be a very good MPU-401 emulation.
+When the PicoGUS is loaded with the pg-mpu.uf2 firmware, it is in MPU-401 emulation mode. Intelligent mode for most titles is supported, and UART mode should work everywhere.
 
 The upper 3.5mm jack on the PicoGUS is the MIDI output port. This port uses the MIDI TRS "Type A" standard. Cables to this standard have the following wiring:
 
 <img width="1050" alt="midi-trs" src="https://user-images.githubusercontent.com/1544908/206978489-8854036b-ce30-40fe-8d57-2d3fdd56a7a9.png">
 
-The least expensive pre-made cable option in the US I've found is [this cable on Sweetwater](https://www.sweetwater.com/store/detail/0-COASTMidi--make-noise-0-coast-midi-cable-1-8-inch-trs-to-5-pin-midi). Sweetwater is a well-regarded musical instrument and equipment retailer, but be warned, their sales engineers are pretty enthusiastic...
+The least expensive pre-made cable option in the US I've found is [this cable on Sweetwater](https://www.sweetwater.com/store/detail/0-COASTMidi--make-noise-0-coast-midi-cable-1-8-inch-trs-to-5-pin-midi) and is the cable I use. Sweetwater is a well-regarded musical instrument and equipment retailer, but be warned, their sales engineers are pretty enthusiastic...
