@@ -17,7 +17,6 @@ Key:
 | 🟢 | Aeon Drift by Disaster Area | |
 | 🟢 | Aquaphobia by RealTech | |
 | 🟢 | Astral Blur by The Black Lotus | |
-
 | 🟢 | Bomb by Impact Studios | |
 | 🟢 | Boost by Doomsday | |
 | 🟢 | Caero by Plant and EMF | |
