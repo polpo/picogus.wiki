@@ -17,9 +17,9 @@
 ✅ Better IRQ support  
 ✅ Better DMA support  
 ✅ Implement MPU-401 emulation and MIDI out on Pico UART  
-📝 Perfect DMA support
-📝 Perfect MPU-401 intelligent mode
-💭 Sound Blaster support?
+📝 Perfect DMA support  
+📝 Perfect MPU-401 intelligent mode  
+💭 Sound Blaster support?  
 
 The current version of the board design is what I'd consider a "beta". I have fabricated it and have done quite a bit of testing on it. However, produce boards at your own risk!
 
