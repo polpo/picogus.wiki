@@ -17,6 +17,7 @@ Key:
 | 🟢 | Aeon Drift by Disaster Area | |
 | 🟢 | Aquaphobia by RealTech | |
 | 🟢 | Astral Blur by The Black Lotus | |
+
 | 🟢 | Bomb by Impact Studios | |
 | 🟢 | Boost by Doomsday | |
 | 🟢 | Caero by Plant and EMF | |
@@ -55,11 +56,13 @@ Key:
 | 🟢 | Xtal by Complex | |
 | 🟢 | bakkslide 7 by Hellcore & Omnicolour | |
 | 🟢 | cöncept by Ümlaüt Design | |
+
+| ⚠️ | Babylon by Psychic Monks | noise apparent in bass-y samples |
+
 | ⚠️ | Disgust by Camorra | Credits at the end have strange timing |
 | ⚠️ | Dope by Complex | Run `PGUSINIT /a 8` before running demo if audio hangs during playback |
 | ⚠️ | Inside by CNCD | DMA sample upload must be disabled by running setup.exe, otherwise plays perfectly |
 | ⚠️ | Second Reality by Future Crew | clicks and pops in the audio, not all the time |
-| 🛑 | Babylon by Psychic Monks | no sound or playback occurs with samples already in RAM |
 | 🛑 | Not Foolish 2 by Green Grapes | Freezes at beginning of demo |
 | 🛑 | te-2rb by tpolm | No sound, gets stuck at beginning of demo |
 
