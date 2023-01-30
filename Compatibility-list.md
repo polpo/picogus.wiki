@@ -45,7 +45,7 @@ Key:
 | 🟢 | The Sea Robot of Love by Orange | |
 | 🟢 | The Secret Life of Mr. Black by Orange | |
 | 🟢 | Solstice by Valhalla | |
-| 🟢 | Stars by Nooon | Uses DMA, but worked on prototype PicoGUS hardware |
+| 🟢 | Stars by Nooon | |
 | 🟢 | Stash by The Black Lotus | |
 | 🟢 | Sunflower by Pulse | |
 | 🟢 | Super Television by Orange | |
