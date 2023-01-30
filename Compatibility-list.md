@@ -5,7 +5,7 @@ Key:
 ⚠️ - Works with issues
 🛑 - Does not work at all
 
-**Compatibility as of firmware v0.3.0**
+**Compatibility as of firmware v0.4.0**
 
 # Gravis Ultrasound
 
