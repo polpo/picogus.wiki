@@ -29,6 +29,7 @@ Key:
 | 🟢 | Genocyd by GMF | |
 | 🟢 | Headache by Psychic Link | |
 | 🟢 | Heartquake by Iguana | |
+| 🟢 | Inside by CNCD | |
 | 🟢 | Jizz by The Black Lotus | |
 | 🟢 | Juice by Psychic Link | |
 | 🟢 | Lasse Reinbøng by Cubic Team & $eeN | |
@@ -58,26 +59,27 @@ Key:
 | ⚠️ | Babylon by Psychic Monks | noise apparent in bass-y samples |
 | ⚠️ | Disgust by Camorra | Credits at the end have strange timing |
 | ⚠️ | Dope by Complex | Run `PGUSINIT /a 8` before running demo if audio hangs during playback |
-| ⚠️ | Inside by CNCD | DMA sample upload must be disabled by running setup.exe, otherwise plays perfectly |
 | ⚠️ | Second Reality by Future Crew | clicks and pops in the audio, not all the time |
 | 🛑 | Not Foolish 2 by Green Grapes | Freezes at beginning of demo |
-| 🛑 | te-2rb by tpolm | No sound, gets stuck at beginning of demo |
+| 🛑 | te-2rb by tpolm | No sound or garbage sound |
 
 
 ## Trackers
 
 | Status | Name | Notes |
 |---|---|---|
+| 🟢 | Fast Tracker 2.08 | |
 | 🟢 | Scream Tracker 3.21 | |
 | ⚠️ | Impulse Tracker 2.14 | changes sampling rate on the fly as channel count changes. Songs play but it results in strange effects |
 
-## Module players
+## Music players
 
 | Status | Name | Notes |
 |---|---|---|
-| 🟢 | CapaMod | Start with `/NDM /TMR` to disable DMA upload and IRQs |
-| 🟢 | Cubic Player | Edit `cp.ini` to disable DMA upload and IRQs |
-| ⚠️ | Mod Master XT | playback has issues |
+| 🟢 | CapaMod |  |
+| 🟢 | Cubic Player |  |
+| 🟢 | Mod Master XT |  |
+| 🛑 | Gravis PlayMIDI | Corrupted samples, hangs during playback |
 
 ## Games
 
@@ -85,13 +87,17 @@ Many games use DMA for sample upload and/or streaming audio playback so are not 
 
 | Status | Name | Notes |
 |---|---|---|
-| 🟢 | Doom | Run `pgusinit /d 12` before playing |
+| 🟢 | Descent | |
+| 🟢 | Doom | Use version 1.9. If sound effects stutter, use `pgusinit /d 8` |
+| 🟢 | Doom II | Use version 1.9. If sound effects stutter, use `pgusinit /d 8` |
+| 🟢 | Duke Nukem 3D | | 
 | 🟢 | Epic Pinball | |
 | 🟢 | Jazz Jackrabbit | |
+| 🟢 | Quake | Use version 1.06 | 
 | 🟢 | Star Control II | |
+| 🟢 | Tyrian 2000 | Run ultramid before playing | 
 | 🟢 | Xixit | |
-| ⚠️ | Duke Nukem 3D | Run `pgusinit /d 12` before playing. Glitches in audio and crashing | 
-| ⚠️ | Tyrian 2000 | Run `pgusinit /d 12` before playing. Music and SFX play in setup but not in the game | 
+| ⚠️ | Hocus Pocus | Using GUS for sound effects may or may not cause game to crash |
 
 ## Utilities
 
