@@ -1,4 +1,4 @@
-# Current status of PicoGUS (2023-01-21, Firmware v0.3.0):
+# Current status of PicoGUS (2023-01-29, Firmware v0.4.0):
 
 ✅ = done, 📝 = work in progress, 💭 = still to be done
 
@@ -17,7 +17,7 @@
 ✅ Better IRQ support  
 ✅ Better DMA support  
 ✅ Implement MPU-401 emulation and MIDI out on Pico UART  
-📝 Perfect DMA support  
+📝 Perfect DMA support (getting really close here!)  
 📝 Perfect MPU-401 intelligent mode  
 💭 Sound Blaster support?  
 
