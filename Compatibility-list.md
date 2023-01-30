@@ -98,6 +98,7 @@ Many games use DMA for sample upload and/or streaming audio playback so are not 
 | 🟢 | Tyrian 2000 | Run ultramid before playing | 
 | 🟢 | Xixit | |
 | ⚠️ | Hocus Pocus | Using GUS for sound effects may or may not cause game to crash |
+| ⚠️ | Warcraft II | Freezes during intro cinematic |
 
 ## Utilities
 
