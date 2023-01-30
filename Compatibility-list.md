@@ -42,6 +42,7 @@ Key:
 | 🟢 | Pump by Iguana | |
 | 🟢 | Robot by Orange | |
 | 🟢 | Robotnik by Rage | |
+| 🟢 | The Sea Robot of Love by Orange | |
 | 🟢 | The Secret Life of Mr. Black by Orange | |
 | 🟢 | Solstice by Valhalla | |
 | 🟢 | Stars by Nooon | Uses DMA, but worked on prototype PicoGUS hardware |
