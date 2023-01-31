@@ -79,6 +79,7 @@ Key:
 |---|---|---|
 | 🟢 | CapaMod |  |
 | 🟢 | Cubic Player |  |
+| 🟢 | DOSMid | Run ultramid before starting, use `/gus` option |
 | 🟢 | Mod Master XT |  |
 | 🛑 | Gravis PlayMIDI | Corrupted samples, hangs during playback |
 
@@ -116,6 +117,8 @@ As a rule, AdLib emulation works on almost anything, except for programs that us
 
 | Status | Name | Notes |
 |---|---|---|
+| 🟢 | DOSMid | Use `/mpu` option |
+| 🟢 | GSPlay | |
 | 🟢 | Monkey Island 2: LeChuck's Revenge | |
 | 🟢 | The Secret of Monkey Island | |
 | 🟢 | Silpheed | Uses intelligent mode |
