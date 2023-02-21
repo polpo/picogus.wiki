@@ -113,10 +113,10 @@ Many games use DMA for sample upload and/or streaming audio playback so are not 
 | 🟢 | Jazz Jackrabbit | |
 | 🟢 | Quake | Use version 1.06 | 
 | 🟢 | Star Control II | |
-| 🟢 | Tyrian 2000 | Run ultramid before playing | 
 | 🟢 | Xixit | |
-| ⚠️ | Hocus Pocus | Using GUS for sound effects may or may not cause game to crash |
-| ⚠️ | Warcraft II | Freezes during intro cinematic |
+| ⚠️ | Hocus Pocus | Using GUS for sound effects may or may not cause game to crash. **Note:** run ultramid from the Ultrasound v4.11 drivers and `__hpgrvs.exe` instead of using the `hocusg.bat` file to start the game. |
+| ⚠️ | Tyrian 2000 | Run ultramid before playing | 
+| ⚠️ | Warcraft II | Dropouts/stuttering when sound effects play |
 
 ## Utilities
 
