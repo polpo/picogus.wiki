@@ -5,7 +5,21 @@ Key:
 ⚠️ - Works with issues
 🛑 - Does not work at all
 
-**Compatibility as of firmware v0.4.0**
+**Compatibility as of firmware v0.5.0**
+
+# General Compatibility Notes
+
+**PicoGUS requires an ISA bus speed of 8.33MHz or lower.** Glitchy playback or silence may happen at higher bus speeds. Also compatibility with different chipsets may vary, specifically for DMA.
+
+Tested known good chipsets:
+* 386SX: Chips & Technologies CS8221
+* 386DX/486: ALi M1419
+* Socket 5/Socket 7: Intel 430FX, Intel 430VX
+* Super Socket 7: ALi Aladdin V
+
+Reported bad chipsets:
+* 386/486: OPTi 82C495SLC
+* Super Socket 7: VIA VT82C598MVP
 
 # Gravis Ultrasound
 
@@ -38,11 +52,13 @@ Key:
 | 🟢 | Megablast by Orange | |
 | 🟢 | Mindtrap by Trauma | |
 | 🟢 | My Summer Demo by Byterapers | |
+| 🟢 | No! by Nooon | |
 | 🟢 | Paper by Psychic Link | |
 | 🟢 | Pump by Iguana | |
 | 🟢 | Robot by Orange | |
 | 🟢 | Robotnik by Rage | |
 | 🟢 | The Sea Robot of Love by Orange | |
+| 🟢 | Second Reality by Future Crew | |
 | 🟢 | The Secret Life of Mr. Black by Orange | |
 | 🟢 | Solstice by Valhalla | |
 | 🟢 | Stars by Nooon | |
@@ -53,16 +69,16 @@ Key:
 | 🟢 | Transgression 2 by MFX | |
 | 🟢 | Unreal by Future Crew | |
 | 🟢 | Verses by EMF | |
-| 🟢 | X14 by Orange | |
+| 🟢 | X14 by Orange | Freezes at the 'Mountain' effect on some machines |
 | 🟢 | Xtal by Complex | |
 | 🟢 | bakkslide 7 by Hellcore & Omnicolour | |
 | 🟢 | cöncept by Ümlaüt Design | |
-| ⚠️ | Babylon by Psychic Monks | noise apparent in bass-y samples |
+| ⚠️ | Babylon by Psychic Monks | Freezes in some transitions |
 | ⚠️ | Disgust by Camorra | Credits at the end have strange timing |
 | ⚠️ | Dope by Complex | Run `PGUSINIT /a 8` before running demo if audio hangs during playback |
-| ⚠️ | Second Reality by Future Crew | clicks and pops in the audio, not all the time |
-| 🛑 | Not Foolish 2 by Green Grapes | Freezes at beginning of demo |
-| 🛑 | te-2rb by tpolm | No sound or garbage sound |
+| ⚠️ | Not Foolish 2 by Green Grapes | Small glitches in audio |
+| ⚠️ | te-2rb by tpolm | Some music playback slowdown |
+| 🛑 | Huge Crowd by Orange and Nooon | Noise and glitches in samples |
 
 
 ## Trackers
@@ -125,3 +141,11 @@ As a rule, AdLib emulation works on almost anything, except for programs that us
 | 🟢 | Wing Commander | Uses intelligent mode |
 | 🟢 | Wing Commander II | Uses intelligent mode |
 | ⚠️ | Frederik Pohl's Gateway | Uses intelligent mode w/ IRQ. Has issues transitioning between songs |
+
+# Tandy 3-Voice
+| Status | Name | Notes |
+|---|---|---|
+| 🟢 | SBVGM | VGM player, plays Sega Master System/Game Gear music files perfectly |
+| 🟢 | The Secret of Monkey Island | |
+| ⚠️ | Maniac Mansion | Cricket chirping sound effect sounds off |
+| 🛑 | Prince of Persia | Hanging high pitched note at start of playback |
