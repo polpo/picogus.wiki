@@ -148,4 +148,5 @@ As a rule, AdLib emulation works on almost anything, except for programs that us
 | 🟢 | SBVGM | VGM player, plays Sega Master System/Game Gear music files perfectly |
 | 🟢 | The Secret of Monkey Island | |
 | ⚠️ | Maniac Mansion | Cricket chirping sound effect sounds off |
+| 🛑 | Paku Paku | Silence when running with TNDY.COM and using `/tandySound` option |
 | 🛑 | Prince of Persia | Hanging high pitched note at start of playback |
