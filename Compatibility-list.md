@@ -150,3 +150,7 @@ As a rule, AdLib emulation works on almost anything, except for programs that us
 | ⚠️ | Maniac Mansion | Cricket chirping sound effect sounds off |
 | 🛑 | Paku Paku | Silence when running with TNDY.COM and using `/tandySound` option |
 | 🛑 | Prince of Persia | Hanging high pitched note at start of playback |
+
+# CMS/Game Blaster
+
+As a rule, CMS emulation works on almost anything, including programs that auto-detect it.
