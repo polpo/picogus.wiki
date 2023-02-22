@@ -105,7 +105,6 @@ Many games use DMA for sample upload and/or streaming audio playback so are not 
 
 | Status | Name | Notes |
 |---|---|---|
-| 🟢 | Descent | |
 | 🟢 | Doom | Use version 1.9. If sound effects stutter, use `pgusinit /d 8` |
 | 🟢 | Doom II | Use version 1.9. If sound effects stutter, use `pgusinit /d 8` |
 | 🟢 | Duke Nukem 3D | | 
@@ -117,6 +116,7 @@ Many games use DMA for sample upload and/or streaming audio playback so are not 
 | ⚠️ | Hocus Pocus | Using GUS for sound effects may or may not cause game to crash. **Note:** run ultramid from the Ultrasound v4.11 drivers and `__hpgrvs.exe` instead of using the `hocusg.bat` file to start the game. |
 | ⚠️ | Tyrian 2000 | Run ultramid before playing | 
 | ⚠️ | Warcraft II | Dropouts/stuttering when sound effects play |
+| 🛑 | Descent | Freezes when loading patches. Regression in FW v0.5.0+ |
 
 ## Utilities
 
