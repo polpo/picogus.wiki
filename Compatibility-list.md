@@ -5,7 +5,7 @@ Key:
 ⚠️ - Works with issues
 🛑 - Does not work at all
 
-**Compatibility as of firmware v0.5.0**
+**Compatibility as of firmware v0.6.1**
 
 # General Compatibility Notes
 
@@ -105,18 +105,23 @@ Many games use DMA for sample upload and/or streaming audio playback so are not 
 
 | Status | Name | Notes |
 |---|---|---|
+| 🟢 | Blood | |
+| 🟢 | Descent | |
 | 🟢 | Doom | Use version 1.9. If sound effects stutter, use `pgusinit /d 8` |
 | 🟢 | Doom II | Use version 1.9. If sound effects stutter, use `pgusinit /d 8` |
 | 🟢 | Duke Nukem 3D | | 
 | 🟢 | Epic Pinball | |
 | 🟢 | Jazz Jackrabbit | |
-| 🟢 | Quake | Use version 1.06 | 
-| 🟢 | Star Control II | |
+| 🟢 | Pinball Fantasies | |
+| 🟢 | Quake | Use version 1.06 |
+| 🟢 | Raptor: Call of the Shadows | |
+| 🟢 | Rise Of The Triad: Dark War | |
 | 🟢 | Xixit | |
+| 🟢 | Zone 66 | |
 | ⚠️ | Hocus Pocus | Using GUS for sound effects may or may not cause game to crash. **Note:** run ultramid from the Ultrasound v4.11 drivers and `__hpgrvs.exe` instead of using the `hocusg.bat` file to start the game. |
+| ⚠️ | Star Control II | When exploring the base on the moon, a sound effect played at the end of messages continues forever through all of GUS memory. To stop it playing, go to sound settings and turn music on and off. |
 | ⚠️ | Tyrian 2000 | Run ultramid before playing | 
 | ⚠️ | Warcraft II | Dropouts/stuttering when sound effects play |
-| 🛑 | Descent | Freezes when loading patches. Regression in FW v0.5.0+ |
 
 ## Utilities
 
