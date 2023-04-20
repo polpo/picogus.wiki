@@ -8,11 +8,22 @@ Choose a free IRQ and DMA on your system. A single jumper sets the IRQ, and two 
 
 When the PicoGUS is loaded with the pg-gus.uf2 firmware, it is in GUS emulation mode. This is the most-developed emulation on the PicoGUS.
 
-## Set the ULTRASND environment variable
+## Install the GUS software and MIDI patches
+
+1. [Download the GUS v4.11 software at this link](https://gona.mactar.hu/GRAVIS/GF1/GUS411CD.ZIP) and extract to a temporary location on your DOS machine and run `INSTALL.EXE`.
+2. Select the **Restore File(s)** option.
+3. Enter **`*.*`** when asked which files you wish to restore.
+4. Use the default location of `C:\ULTRASND` for the installation directory.
+
+## Set the ULTRASND and ULTRADIR environment variable
 
 Set the ULTRASND environment variable by placing the following in your `autoexec.bat` or temporarily on the DOS prompt, where `x` is the GUS port, `y` the configured DMA, and `z` is the IRQ. Recommended settings are port 240, DMA 1, and IRQ 5. The PicoGUS will be configured to run on the port specified in ULTRASND, but the DMA and IRQ must reflect what the jumper settings are.
 
 `SET ULTRASND=x,y,y,z,z`
+
+Set the ULTRADIR environment variable to the installation directory, which should be `C:\ULTRASND`.
+
+`SET ULTRADIR=C:\ULTRASND`
 
 ## Run PGUSINIT.EXE
 
@@ -25,8 +36,6 @@ On a real GUS, you'd run ULTRINIT.EXE to initialize the card. Some versions of U
 ## Run some GUS software!
 
 Pick a program from the [[Compatibility list]] page to run to put your PicoGUS through its paces!
-
-Some software needs the GUS software installed for MIDI patches, typically games with MIDI music. You can install the GUS_411.zip file available at http://www.gravisultrasound.com/installdisks.htm, but skip the part of the installation that detects your card's IRQ and DMA as that will fail. One thing to note is that currently most games that use the GUS MIDI patches do not work.
 
 # AdLib emulation
 
