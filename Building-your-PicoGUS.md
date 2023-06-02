@@ -22,7 +22,7 @@ For your convenience, here are projects ready to be added to cart and checked ou
 One part not available in from Digi-Key or Mouser is the GY-PCM5102 DAC board. Search Amazon, eBay, or Aliexpress for this part number, or use the following affiliate links which should have good availability from reputable sellers. I have used both of the boards from these links successfully. If you order from the links I will get a cut of few cents.
 
 * [GY-PCM5102 on Amazon](https://amzn.to/3f4SKn9)
-* [GY-PCM5102 on AliExpress](https://s.click.aliexpress.com/e/_DFdpe83)
+* [GY-PCM5102 on AliExpress](https://s.click.aliexpress.com/e/_DD8kqJ7)
 
 # Assembling the PicoGUS
 
