@@ -138,13 +138,17 @@ As a rule, AdLib emulation works on almost anything, except for programs that us
 
 | Status | Name | Notes |
 |---|---|---|
+| 🟢 | A-10 Tank Killer | Uses intelligent mode w/ IRQ |
 | 🟢 | DOSMid | Use `/mpu` option |
 | 🟢 | GSPlay | |
 | 🟢 | Monkey Island 2: LeChuck's Revenge | |
+| 🟢 | Princess Maker 2 | Uses intelligent mode w/ IRQ |
 | 🟢 | The Secret of Monkey Island | |
 | 🟢 | Silpheed | Uses intelligent mode |
+| 🟢 | Simon the Sorcerer | |
 | 🟢 | Wing Commander | Uses intelligent mode |
 | 🟢 | Wing Commander II | Uses intelligent mode |
+| 🟢 | Wonderland | Uses intelligent mode w/ IRQ |
 | ⚠️ | Frederik Pohl's Gateway | Uses intelligent mode w/ IRQ. Has issues transitioning between songs |
 
 # Tandy 3-Voice
