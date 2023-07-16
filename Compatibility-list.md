@@ -146,6 +146,7 @@ As a rule, AdLib emulation works on almost anything, except for programs that us
 | 🟢 | The Secret of Monkey Island | |
 | 🟢 | Silpheed | Uses intelligent mode |
 | 🟢 | Simon the Sorcerer | |
+| 🟢 | Windows 9x | Go to the Add New Hardware wizard, and choose the vendor "Microsoft" and device "MPU-401 Compatible" |
 | 🟢 | Wing Commander | Uses intelligent mode |
 | 🟢 | Wing Commander II | Uses intelligent mode |
 | 🟢 | Wonderland | Uses intelligent mode w/ IRQ |
