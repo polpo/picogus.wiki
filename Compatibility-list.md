@@ -14,8 +14,13 @@ Key:
 Tested known good chipsets:
 * 386SX: Chips & Technologies CS8221
 * 386DX/486: ALi M1419
+* 486: SiS 85C496/497
 * Socket 5/Socket 7: Intel 430FX, Intel 430VX
 * Super Socket 7: ALi Aladdin V
+* Slot 1/Socket 370: VIA Apollo Pro 133A
+
+Chipsets that work, with some issues
+* 386 SoC: ALi M6117D (used in Hand386 & single board computers, some titles have issues)
 
 Reported bad chipsets:
 * 386/486: OPTi 82C495SLC
@@ -87,16 +92,16 @@ Reported bad chipsets:
 |---|---|---|
 | 🟢 | Fast Tracker 2.08 | |
 | 🟢 | Scream Tracker 3.21 | |
-| ⚠️ | Impulse Tracker 2.14 | changes sampling rate on the fly as channel count changes. Songs play but it results in strange effects |
+| ⚠️ | Impulse Tracker 2.14 | Constantly changes sampling rate on the fly as channel count changes, can sometimes cause audible issues on *some* tracks. |
 
 ## Music players
 
 | Status | Name | Notes |
 |---|---|---|
 | 🟢 | CapaMod |  |
-| 🟢 | Cubic Player |  |
 | 🟢 | DOSMid | Run ultramid before starting, use `/gus` option |
 | 🟢 | Mod Master XT |  |
+| ⚠️ | Cubic Player | Some reports of freezing, need to investigate further. It runs perfectly on the machines I've tested it on with the exception of the Hand386... |
 | 🛑 | Gravis PlayMIDI | Corrupted samples, hangs during playback |
 
 ## Games
@@ -116,12 +121,13 @@ Many games use DMA for sample upload and/or streaming audio playback so are not 
 | 🟢 | Quake | Use version 1.06 |
 | 🟢 | Raptor: Call of the Shadows | |
 | 🟢 | Rise Of The Triad: Dark War | |
+| 🟢 | Warcraft II | |
 | 🟢 | Xixit | |
 | 🟢 | Zone 66 | |
-| ⚠️ | Hocus Pocus | Using GUS for sound effects may or may not cause game to crash. **Note:** run ultramid from the Ultrasound v4.11 drivers and `__hpgrvs.exe` instead of using the `hocusg.bat` file to start the game. |
+| ⚠️ | Hocus Pocus | Using GUS for sound effects may or may not cause game to crash. The most recent firmware version has greatly improved this. **Note:** run ultramid from the Ultrasound v4.11 drivers and `__hpgrvs.exe` instead of using the `hocusg.bat` file to start the game. 
 | ⚠️ | Star Control II | When exploring the base on the moon, a sound effect played at the end of messages continues forever through all of GUS memory. To stop it playing, go to sound settings and turn music on and off. |
 | ⚠️ | Tyrian 2000 | Run ultramid before playing | 
-| ⚠️ | Warcraft II | Dropouts/stuttering when sound effects play |
+
 
 ## Utilities
 
