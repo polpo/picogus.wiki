@@ -36,6 +36,7 @@ Reported bad chipsets:
 | 🟢 | Aeon Drift by Disaster Area | |
 | 🟢 | Aquaphobia by RealTech | |
 | 🟢 | Astral Blur by The Black Lotus | |
+| 🟢 | Babylon by Psychic Monks | Freezes in some transitions |
 | 🟢 | Bomb by Impact Studios | |
 | 🟢 | Boost by Doomsday | |
 | 🟢 | Caero by Plant and EMF | |
@@ -58,6 +59,7 @@ Reported bad chipsets:
 | 🟢 | Mindtrap by Trauma | |
 | 🟢 | My Summer Demo by Byterapers | |
 | 🟢 | No! by Nooon | |
+| 🟢 | Not Foolish 2 by Green Grapes | Small glitches in audio |
 | 🟢 | Paper by Psychic Link | |
 | 🟢 | Pump by Iguana | |
 | 🟢 | Robot by Orange | |
@@ -78,13 +80,10 @@ Reported bad chipsets:
 | 🟢 | Xtal by Complex | |
 | 🟢 | bakkslide 7 by Hellcore & Omnicolour | |
 | 🟢 | cöncept by Ümlaüt Design | |
-| ⚠️ | Babylon by Psychic Monks | Freezes in some transitions |
 | ⚠️ | Disgust by Camorra | Credits at the end have strange timing |
-| ⚠️ | Dope by Complex | Run `PGUSINIT /a 8` before running demo if audio hangs during playback |
-| ⚠️ | Not Foolish 2 by Green Grapes | Small glitches in audio |
+| ⚠️ | Dope by Complex | Run `PGUSINIT /a 8` before running demo if audio hangs during playback. Newer firmware versions _should_ work perfectly |
+| ⚠️ | Huge Crowd by Orange and Nooon | Intro forces sample upload on DMA channel 1. If your PicoGUS is not set to DMA 1, you will get random noise in samples |
 | ⚠️ | te-2rb by tpolm | Some music playback slowdown |
-| 🛑 | Huge Crowd by Orange and Nooon | Noise and glitches in samples |
-
 
 ## Trackers
 
@@ -92,7 +91,7 @@ Reported bad chipsets:
 |---|---|---|
 | 🟢 | Fast Tracker 2.08 | |
 | 🟢 | Scream Tracker 3.21 | |
-| ⚠️ | Impulse Tracker 2.14 | Constantly changes sampling rate on the fly as channel count changes, can sometimes cause audible issues on *some* tracks. |
+| ⚠️ | Impulse Tracker 2.14 | Constantly changes sampling rate on the fly as channel count changes, can sometimes cause audible issues on *some* tracks. Newer firmware greatly improves this. |
 
 ## Music players
 
