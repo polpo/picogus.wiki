@@ -44,6 +44,7 @@ Reported bad chipsets:
 | 🟢 | Crystal Dream II by Triton | |
 | 🟢 | DX Project by RealTech | |
 | 🟢 | Deesbab by Orange | |
+| 🟢 | Disgust by Camorra | |
 | 🟢 | Facts of Life (House part) by Witan | |
 | 🟢 | Fluid Motion by Valhalla | |
 | 🟢 | Genocyd by GMF | |
@@ -59,7 +60,7 @@ Reported bad chipsets:
 | 🟢 | Mindtrap by Trauma | |
 | 🟢 | My Summer Demo by Byterapers | |
 | 🟢 | No! by Nooon | |
-| 🟢 | Not Foolish 2 by Green Grapes | Small glitches in audio |
+| 🟢 | Not Foolish 2 by Green Grapes | |
 | 🟢 | Paper by Psychic Link | |
 | 🟢 | Pump by Iguana | |
 | 🟢 | Robot by Orange | |
@@ -80,7 +81,6 @@ Reported bad chipsets:
 | 🟢 | Xtal by Complex | |
 | 🟢 | bakkslide 7 by Hellcore & Omnicolour | |
 | 🟢 | cöncept by Ümlaüt Design | |
-| ⚠️ | Disgust by Camorra | Credits at the end have strange timing |
 | ⚠️ | Dope by Complex | Run `PGUSINIT /a 8` before running demo if audio hangs during playback. Newer firmware versions _should_ work perfectly |
 | ⚠️ | Huge Crowd by Orange and Nooon | Intro forces sample upload on DMA channel 1. If your PicoGUS is not set to DMA 1, you will get random noise in samples |
 | ⚠️ | te-2rb by tpolm | Some music playback slowdown |
