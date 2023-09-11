@@ -24,7 +24,7 @@ Chipsets that work, with some issues
 
 Reported bad chipsets:
 * 386/486: OPTi 82C495SLC
-* Super Socket 7: VIA VT82C598MVP
+* Super Socket 7: VIA VT82C598MVP aka MVP3. Note that the only issues are with GUS emulation mode, and this chipset also has poor compatibility with a real GUS.
 
 # Gravis Ultrasound
 
