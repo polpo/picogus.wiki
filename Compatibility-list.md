@@ -25,7 +25,7 @@ Key:
 | 🟢 | Socket 3 (486) | [SiS 85C496/497](https://theretroweb.com/chipsets/417) | |
 | 🟢 | Socket 3 (486) | [SiS 85C460](https://theretroweb.com/chipsets/414) | |
 | 🟢 | Socket 3 (486) | [UMC UM8498/8496](https://theretroweb.com/chipsets/467) | |
-| ⚠️ | Socket 3 (486) | [VIA VT82C486 (GMC)](https://theretroweb.com/chipsets/485) | Second Reality freezes before the spaceships appear in the intro, may be other issues |
+| ⚠️ | Socket 3 (486) | [VIA VT82C486 (GMC)](https://theretroweb.com/chipsets/485) | Second Reality freezes before the spaceships appear in the intro, may be other issues. May be linked to ISA VGA card |
 | 🟢 | 386DX/486 | [ALi M1419](https://theretroweb.com/chipsets/171) |
 | 🛑* | 386DX/486 | [OPTi 82C495SLC](https://theretroweb.com/chipsets/375) | *Need more compatibility reports for this chipset |
 | ⚠️ | 386SX SoC | [ALi M6117D](https://theretroweb.com/chipsets/182) | used in Hand386 & single board computers, some GUS titles have issues |
