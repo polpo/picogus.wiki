@@ -18,10 +18,10 @@ Key:
 | 🟢 | Socket 8 | [450KX](https://theretroweb.com/chipsets/279) | |
 | 🟢 | Super Socket 7 | [ALi Aladdin V](https://theretroweb.com/chipsets/180) | |
 | ⚠️ | Super Socket 7 | [VIA VT82C598MVP (MVP3)](https://theretroweb.com/chipsets/495) | *Note that the only issues are with GUS emulation mode, and this chipset also has poor compatibility with a real GUS. DMA is affected in games like Doom. |
+| ⚠️ | Super Socket 7 | [SiS 530/5595 (Sinbad)](https://theretroweb.com/chipsets/428) | Random hangs/crashes in GUS mode |
 | 🟢 | Socket 7 | [Intel 430FX](https://theretroweb.com/chipsets/274) | Primary dev platform for PicoGUS. [One reported Gateway 2000 OEM motherboard](https://github.com/polpo/picogus/issues/13) with a fixed ISA bus speed of 11MHz does not work. |
 | 🟢 | Socket 7 | [Intel 430VX](https://theretroweb.com/chipsets/277) | Primary dev platform for PicoGUS |
 | 🟢 | Socket 7 | [Intel 430TX](https://theretroweb.com/chipsets/278) | |
-| ⚠️ | Socket 7 | [SiS 530/5595 (Sinbad)](https://theretroweb.com/chipsets/428) | Random hangs/crashes in GUS mode |
 | 🟢 | Socket 3 (486) | [SiS 85C496/497](https://theretroweb.com/chipsets/417) | |
 | 🟢 | Socket 3 (486) | [SiS 85C460](https://theretroweb.com/chipsets/414) | |
 | 🟢 | Socket 3 (486) | [UMC UM8498/8496](https://theretroweb.com/chipsets/467) | |
