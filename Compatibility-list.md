@@ -22,7 +22,7 @@ Key:
 | 🟢 | Socket 7 | [Intel 430FX](https://theretroweb.com/chipsets/274) | Primary dev platform for PicoGUS. [One reported Gateway 2000 OEM motherboard](https://github.com/polpo/picogus/issues/13) with a fixed ISA bus speed of 11MHz does not work. |
 | 🟢 | Socket 7 | [Intel 430VX](https://theretroweb.com/chipsets/277) | Primary dev platform for PicoGUS |
 | 🟢 | Socket 7 | [Intel 430TX](https://theretroweb.com/chipsets/278) | |
-| 🟢 | Socket 3 (486) | [SiS 85C496/497](https://theretroweb.com/chipsets/417) | |
+| ⚠️ | Socket 3 (486) | [SiS 85C496/497](https://theretroweb.com/chipsets/417) | Everything works but firmware flashing from DOS |
 | 🟢 | Socket 3 (486) | [SiS 85C460](https://theretroweb.com/chipsets/414) | |
 | 🟢 | Socket 3 (486) | [UMC UM8498/8496](https://theretroweb.com/chipsets/467) | |
 | ⚠️ | Socket 3 (486) | [VIA VT82C486 (GMC)](https://theretroweb.com/chipsets/485) | Second Reality freezes before the spaceships appear in the intro, may be other issues. May be linked to ISA VGA card |
