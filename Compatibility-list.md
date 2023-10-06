@@ -23,7 +23,7 @@ Key:
 | 🟢 | Socket 7 | [Intel 430VX](https://theretroweb.com/chipsets/277) | Primary dev platform for PicoGUS |
 | 🟢 | Socket 7 | [Intel 430TX](https://theretroweb.com/chipsets/278) | |
 | ⚠️ | Socket 3 (486) | [SiS 85C496/497](https://theretroweb.com/chipsets/417) | Everything works but firmware flashing from DOS |
-| ⚠️ | Socket 3 (486) | [VIA VT82C486 (GMC)](https://theretroweb.com/chipsets/485) | Second Reality freezes before the spaceships appear in the intro, may be other issues. May be linked to ISA VGA card |
+| 🟢 | Socket 3 (486) | [VIA VT82C486 (GMC)](https://theretroweb.com/chipsets/485) | |
 | 🟢 | Socket 2 (486) | [SiS 85C460](https://theretroweb.com/chipsets/414) | |
 | 🟢 | Socket 2 (486) | [UMC UM8498/8496](https://theretroweb.com/chipsets/467) | |
 | 🟢 | Socket 2 (486) | [VLSI VL82C486](https://theretroweb.com/chipsets/571) | |
