@@ -162,7 +162,7 @@ As a rule, AdLib emulation works on almost anything, except for programs that us
 | 🟢 | Wing Commander | Uses intelligent mode |
 | 🟢 | Wing Commander II | Uses intelligent mode |
 | 🟢 | Wonderland | Uses intelligent mode w/ IRQ |
-| ⚠️ | Frederik Pohl's Gateway | Uses intelligent mode w/ IRQ. Has issues transitioning between songs |
+| ⚠️ | Frederik Pohl's Gateway | Uses intelligent mode w/ IRQ. Has issues transitioning between songs at the beginning of the game due to a bug in original game. This can be worked around by running [the game via gatefix.com, available in this Vogons thread](https://www.vogons.org/viewtopic.php?p=338475#p338475). |
 
 # Tandy 3-Voice
 | Status | Name | Notes |
