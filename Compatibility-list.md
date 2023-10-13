@@ -168,8 +168,9 @@ As a rule, AdLib emulation works on almost anything, except for programs that us
 | Status | Name | Notes |
 |---|---|---|
 | 🟢 | SBVGM | VGM player, plays Sega Master System/Game Gear music files perfectly |
+| 🟢 | Maniac Mansion (both original and enhanced) | Fixed with new Tandy sound core in v0.7.0+ firmware |
 | 🟢 | The Secret of Monkey Island | |
-| ⚠️ | Maniac Mansion | Cricket chirping sound effect sounds off |
+| 🟢 | Zak McKracken and the Alien Mindbenders | |
 | 🛑 | Paku Paku | Silence when running with TNDY.COM and using `/tandySound` option |
 | 🛑 | Prince of Persia | Hanging high pitched note at start of playback |
 
