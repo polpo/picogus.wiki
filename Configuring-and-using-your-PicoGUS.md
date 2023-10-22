@@ -1,6 +1,6 @@
 # Setting IRQ/DMA jumpers
 
-Choose a free IRQ and DMA on your system. A single jumper sets the IRQ, and two jumpers are used to set the DMA. In the following image, the jumpers are set for IRQ 5 and DMA 1, which are typical for GUS emulation.
+Choose a free IRQ and DMA on your system. A single jumper sets the IRQ, and two jumpers are used to set the DMA. In the following image, the jumpers are set for IRQ 5 and DMA 1, which are typical for GUS emulation. __NOTE:__ on PicoGUS v1.1.x and the PicoGUS Femto Edition ISA adapter, a DMA _must_ be set for the card to work, even when emulating cards that do not use DMA.
 
 ![jumpers](https://user-images.githubusercontent.com/1544908/197695585-e54e5560-c1c1-41b9-8023-5f44b8ccc8c9.jpg)
 
