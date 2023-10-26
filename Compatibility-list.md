@@ -32,6 +32,7 @@ Key:
 | ⚠️ | 386SX SoC | [ALi M6117D](https://theretroweb.com/chipsets/182) | used in Hand386 & single board computers, some GUS titles have issues |
 | ⚠️ | 286/386SX | [OPTi 82C295](https://theretroweb.com/chipsets/365) | Random hangs/crashes in GUS mode |
 | 🟢 | 286/386SX | [Chips & Technologies CS8221 (NEAT)](https://theretroweb.com/chipsets/214) | |
+| 🛑 | 8088 | [IBM PC 5150](https://en.wikipedia.org/wiki/IBM_Personal_Computer) | PicoGUS is too slow to deassert IOCHRDY, may be fixable |
 
 # Gravis Ultrasound
 
