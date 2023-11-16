@@ -19,6 +19,7 @@ Key:
 | 🟢 | Super Socket 7 | [ALi Aladdin V](https://theretroweb.com/chipsets/180) | |
 | ⚠️ | Super Socket 7 | [VIA VT82C598MVP (MVP3)](https://theretroweb.com/chipsets/495) | *Note that the only issues are with GUS emulation mode, and this chipset also has poor compatibility with a real GUS. DMA is affected in games like Doom. |
 | ⚠️ | Super Socket 7 | [SiS 530/5595 (Sinbad)](https://theretroweb.com/chipsets/428) | Random hangs/crashes in GUS mode |
+| 🛑 | Vortex86 | Icop Vortex86-6071 | Does not work at all |
 | 🟢 | Socket 7 | [Intel 430FX](https://theretroweb.com/chipsets/274) | Primary dev platform for PicoGUS. [One reported Gateway 2000 OEM motherboard](https://github.com/polpo/picogus/issues/13) with a fixed ISA bus speed of 11MHz does not work. |
 | 🟢 | Socket 7 | [Intel 430VX](https://theretroweb.com/chipsets/277) | Primary dev platform for PicoGUS |
 | 🟢 | Socket 7 | [Intel 430TX](https://theretroweb.com/chipsets/278) | |
@@ -163,7 +164,7 @@ As a rule, AdLib emulation works on almost anything, except for programs that us
 | 🟢 | Wing Commander | Uses intelligent mode |
 | 🟢 | Wing Commander II | Uses intelligent mode |
 | 🟢 | Wonderland | Uses intelligent mode w/ IRQ |
-| ⚠️ | Frederik Pohl's Gateway | Uses intelligent mode w/ IRQ. Has issues transitioning between songs at the beginning of the game due to a bug in original game. This can be worked around by running [the game via gatefix.com, available in this Vogons thread](https://www.vogons.org/viewtopic.php?p=338475#p338475). |
+| 🟢 | Frederik Pohl's Gateway | Uses intelligent mode w/ IRQ. PicoGUS automatically works around a bug with transitioning between songs at the beginning of the game. This workaround may cause other games to trip up, so run pgusinit before starting another game. |
 
 # Tandy 3-Voice
 | Status | Name | Notes |
