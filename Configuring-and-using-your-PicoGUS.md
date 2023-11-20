@@ -1,6 +1,6 @@
 # Setting IRQ/DMA jumpers
 
-Choose a free IRQ and DMA on your system. A single jumper sets the IRQ, and two jumpers are used to set the DMA. In the following image, the jumpers are set for IRQ 5 and DMA 1, which are typical for GUS emulation. __NOTE:__ on PicoGUS v1.1.x and the PicoGUS Femto Edition ISA adapter, a DMA _must_ be set for the card to work, even when emulating cards that do not use DMA.
+Choose a free IRQ and DMA on your system. A single jumper sets the IRQ, and two jumpers are used to set the DMA. In the following image, the jumpers are set for IRQ 5 and DMA 1, which are typical for GUS emulation. __NOTE:__ on PicoGUS v1.1.x and the PicoGUS Femto Edition ISA adapter, a DMA _must_ be set for the card to work, even when emulating cards that do not use DMA. PicoGUS 2.0 can be used with no DMA jumpers set. This is handy for emulating cards like MPU-401 or Adlib that do not use DMA.
 
 ![jumpers](https://user-images.githubusercontent.com/1544908/197695585-e54e5560-c1c1-41b9-8023-5f44b8ccc8c9.jpg)
 
@@ -10,10 +10,7 @@ When the PicoGUS is loaded with the pg-gus.uf2 firmware, it is in GUS emulation 
 
 ## Install the GUS software and MIDI patches
 
-1. [Download the GUS v4.11 software at this link](https://gona.mactar.hu/GRAVIS/GF1/GUS411CD.ZIP) and extract to a temporary location on your DOS machine and run `INSTALL.EXE`.
-2. Select the **Restore File(s)** option.
-3. Enter **`*.*`** when asked which files you wish to restore.
-4. Use the default location of `C:\ULTRASND` for the installation directory.
+[Download the GUS v4.11 software installation .zip](https://polpo.org/picogus/ultrasnd.zip) and extract to `C:\ULTRASND` on your DOS machine.
 
 ## Set the ULTRASND and ULTRADIR environment variable
 
@@ -45,11 +42,11 @@ When the PicoGUS is loaded with the pg-adlib.uf2 firmware, it is in AdLib emulat
 
 When the PicoGUS is loaded with the pg-mpu.uf2 firmware, it is in MPU-401 emulation mode. Intelligent mode for most titles is supported, and UART mode should work everywhere.
 
-The upper 3.5mm jack on the PicoGUS is the MIDI output port. This port uses the [MIDI TRS "Type A" standard](https://minimidi.world/) (note that the TRS cables that come with the Orpheus and PCMIDI cards from [PCMIDI.eu](https://pcmidi.eu) are "Type B" and will _not_ work on PicoGUS). Cables to the "Type A" standard have the following wiring:
+The MIDI output port uses the [MIDI TRS "Type A" standard](https://minimidi.world/) (note that the TRS cables that come with the Orpheus and PCMIDI cards from [PCMIDI.eu](https://pcmidi.eu) are "Type B" and will _not_ work on PicoGUS). Cables to the "Type A" standard have the following wiring:
 
 <img width="1050" alt="midi-trs" src="https://user-images.githubusercontent.com/1544908/206978489-8854036b-ce30-40fe-8d57-2d3fdd56a7a9.png">
 
-The least expensive pre-made cable option in the US I've found is [this cable on Sweetwater](https://www.sweetwater.com/store/detail/0-COASTMidi--make-noise-0-coast-midi-cable-1-8-inch-trs-to-5-pin-midi) and is the cable I use. Sweetwater is a well-regarded musical instrument and equipment retailer, but be warned, their sales engineers are pretty enthusiastic...
+PicoGUS 2.0 boards purchased from my Tindie store come with the adapter, but if you have another revision, the least expensive pre-made cable option in the US I've found is [this cable on Sweetwater](https://www.sweetwater.com/store/detail/0-COASTMidi--make-noise-0-coast-midi-cable-1-8-inch-trs-to-5-pin-midi) and is the cable I use. Sweetwater is a well-regarded musical instrument and equipment retailer, but be warned, their sales engineers are pretty enthusiastic...
 
 # Tandy 3-Voice
 
@@ -62,3 +59,9 @@ This emulation is on port 2C0h by default, to avoid conflicts or masked IO on th
 When the PicoGUS is loaded with the pg-cms.uf2 firmware, it is in CMS/Game Blaster emulation mode.
 
 This emulation is on port 220h by default. If that conflicts with an existing Sound Blaster compatible card in your system, the base port can be changed with `pgusinit.exe`.
+
+# Gameport Joystick
+
+A USB joystick can be connected to the PicoGUS, which can emulate a gameport joystick. PicoGUS 2.0 has a USB-A port and joysticks can be directly connected. Earlier versions of PicoGUS need a powered USB OTG adapter or hub to connect the joystick to the Pico's micro USB-B port.
+
+Currently Xbox 360-style Xinput and Sony DualShock 4 gamepads are supported. Support for more joysticks is planned. The left stick and d-pad  and A/B or cross/circle buttons are mapped to the first gameport joystick, and the right stick and X/Y or square/triangle buttons are mapped to the second gameport joytick.
