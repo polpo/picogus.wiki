@@ -1,6 +1,6 @@
 If you've [purchased a PicoGUS 2.0 from my Tindie store](https://www.tindie.com/products/polpo/picogus-sound-card-emulator-for-isa-retro-pcs/) or [built your own with the design files in this repository](https://github.com/polpo/picogus/tree/main/hw-chipdown), here's how to get started.
 
-![PicoGUS 2.0 PCB](https://github.com/polpo/picogus/assets/1544908/821f109e-6e85-4230-8ad6-4359dd04f539)
+![PicoGUS 2.0 PCB](https://github.com/polpo/picogus/assets/1544908/196bc9de-d70c-4a39-8c22-05590d4a27fa)
 
 ## Getting started
 
