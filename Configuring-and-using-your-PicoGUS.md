@@ -24,7 +24,7 @@ Set the ULTRADIR environment variable to the installation directory, which shoul
 
 ## Run PGUSINIT.EXE
 
-The software release archive available at https://github.com/polpo/picogus/releases includes the PGUSINIT.EXE program which will detect and initialize the PicoGUS. If running it reports success, your PicoGUS is working!
+The software release archive available at https://github.com/polpo/picogus/releases/latest includes the PGUSINIT.EXE program which will detect and initialize the PicoGUS. If running it reports success, your PicoGUS is working! The archive includes the .uf2 firmware files which can be used to switch modes using pgusinit’s /f option.
 
 PGUSINIT.EXE has an option, `/a n` to set the audio rendering buffer size. Tweaking this value may help with freezes or audio glitches in some programs.
 
