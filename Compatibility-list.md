@@ -159,10 +159,6 @@ Most SB or AdLib supporting games work, but there are a few with issues or need 
 | 🛑 | Dig It! | Fails to detect the SB or AdLib |
 | 🛑 | mental surgery by Future Crew | This and other STMIK productions fail to detect or hang |
 
-# AdLib
-
-
-
 # MPU-401
 
 | Status | Name | Notes |
