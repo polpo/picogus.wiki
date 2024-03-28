@@ -145,9 +145,23 @@ Many games use DMA for sample upload and/or streaming audio playback so are not 
 | 🟢 | GUSDUMP by Firelight | |
 | ⚠️ | ULTRINIT | some versions run, some don't. Use PGUSINIT instead. |
 
+# Sound Blaster/AdLib
+
+Most SB or AdLib supporting games work, but there are a few with issues or need the `/w` pgusinit option below. If you are on a fast machine and running an early AdLib supporting game results in weird audio, the `/w` pgusinit option can fix it.
+
+| Status | Name | Notes |
+|---|---|---|
+| 🟢 | 688 Attack Sub | Requires `/w` pgusinit option |
+| ⚠️ | Scream Tracker 2 | Noise in sound output (uses direct DAC mode) |
+| ⚠️ | EdLib | Some instruments are "crunchy" sounding |
+| 🛑 | Duke Nukem II | ADPCM is not currently supported |
+| 🛑 | Tyrian | Fails to initialize the SB |
+| 🛑 | Dig It! | Fails to detect the SB or AdLib |
+| 🛑 | mental surgery by Future Crew | This and other STMIK productions fail to detect or hang |
+
 # AdLib
 
-As a rule, AdLib emulation works on almost anything, except for programs that use AdLib for PCM out.
+
 
 # MPU-401
 
