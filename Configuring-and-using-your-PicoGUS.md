@@ -1,6 +1,6 @@
 # Setting IRQ/DMA jumpers
 
-Choose a free IRQ and DMA on your system. A single jumper sets the IRQ, and two jumpers are used to set the DMA. In the following image, the jumpers are set for IRQ 5 and DMA 1, which are typical for GUS emulation. __NOTE:__ on PicoGUS v1.1.x and the PicoGUS Femto Edition ISA adapter, a DMA _must_ be set for the card to work, even when emulating cards that do not use DMA. PicoGUS 2.0 can be used with no DMA jumpers set. This is handy for emulating cards like MPU-401 or Adlib that do not use DMA.
+Choose a free IRQ and DMA on your system. A single jumper sets the IRQ, and two jumpers are used to set the DMA. In the following image, the jumpers are set for IRQ 5 and DMA 1, which are typical for GUS emulation. If you are using DMA 1, both DMA jumpers marked "1" must be closed, and for DMA 3, both DMA jumpers marked "3" must be closed. __NOTE:__ on PicoGUS v1.1.x and the PicoGUS Femto Edition ISA adapter, a DMA _must_ be set for the card to work, even when emulating cards that do not use DMA. PicoGUS 1.2 and 2.0 can be used with no DMA jumpers set. This is handy for emulating cards like MPU-401 or Adlib that do not use DMA without needing to take up a precious DMA channel.
 
 ![jumpers](https://user-images.githubusercontent.com/1544908/197695585-e54e5560-c1c1-41b9-8023-5f44b8ccc8c9.jpg)
 
@@ -10,13 +10,17 @@ When the PicoGUS is loaded with the pg-gus.uf2 firmware, it is in GUS emulation 
 
 ## Install the GUS software and MIDI patches
 
-[Download the GUS v4.11 software installation .zip](https://polpo.org/picogus/ultrasnd.zip) and extract to `C:\ULTRASND` on your DOS machine.
+[Download the GUS v4.11 software installation .zip](https://picog.us/ultrasnd.zip) and extract to `C:\ULTRASND` on your DOS machine.
 
 ## Set the ULTRASND and ULTRADIR environment variable
 
-Set the ULTRASND environment variable by placing the following in your `autoexec.bat` or temporarily on the DOS prompt, where `x` is the GUS port, `y` the configured DMA, and `z` is the IRQ. Recommended settings are port 240, DMA 1, and IRQ 5. The PicoGUS will be configured to run on the port specified in ULTRASND, but the DMA and IRQ must reflect what the jumper settings are.
+Set the ULTRASND environment variable by placing the following in your `autoexec.bat` or temporarily on the DOS prompt, where `x` is the GUS port, `y` the configured DMA, and `z` is the IRQ. Note that the DMA and IRQ numbers are repeated. The PicoGUS will be configured to run on the port specified in ULTRASND, but the DMA and IRQ must reflect what the jumper settings are.
 
 `SET ULTRASND=x,y,y,z,z`
+
+For example for the recommended settings settings of port 240, DMA 1, and IRQ 5, the setting would be:
+
+`SET ULTRASND=240,1,1,5,5`
 
 Set the ULTRADIR environment variable to the installation directory, which should be `C:\ULTRASND`.
 
@@ -34,19 +38,23 @@ On a real GUS, you'd run ULTRINIT.EXE to initialize the card. Some versions of U
 
 Pick a program from the [[Compatibility list]] page to run to put your PicoGUS through its paces!
 
-# AdLib emulation
+# Sound Blaster emulation
 
-When the PicoGUS is loaded with the pg-adlib.uf2 firmware, it is in AdLib emulation mode. Most AdLib software will run. Accuracy is not perfect, but is much better than SBOS... 😉
+When the PicoGUS is loaded with the pg-sb.uf2 firmware, it is in Sound Blaster 2.0 emulation mode. Most Sound Blaster and AdLib software will run. ADPCM is not supported, so Duke Nukem II will not have sampled audio without patching the game. Accuracy is not perfect, but is much better than SBOS... 😉
+
+At the recommended settings for Sound Blaster of port 220, DMA 1, and IRQ 5, set the following BLASTER environment variable:
+
+`SET BLASTER=A220 I5 D1 T3`
 
 # MPU-401 emulation
 
-When the PicoGUS is loaded with the pg-mpu.uf2 firmware, it is in MPU-401 emulation mode. Intelligent mode for most titles is supported, and UART mode should work everywhere.
+When the PicoGUS is loaded with the pg-mpu.uf2 firmware, it is in MPU-401 emulation mode. Intelligent mode for all known titles is supported, and UART mode should work everywhere.
 
 The MIDI output port uses the [MIDI TRS "Type A" standard](https://minimidi.world/) (note that the TRS cables that come with the Orpheus and PCMIDI cards from [PCMIDI.eu](https://pcmidi.eu) are "Type B" and will _not_ work on PicoGUS). Cables to the "Type A" standard have the following wiring:
 
 <img width="1050" alt="midi-trs" src="https://user-images.githubusercontent.com/1544908/206978489-8854036b-ce30-40fe-8d57-2d3fdd56a7a9.png">
 
-PicoGUS 2.0 boards purchased from my Tindie store come with the adapter, but if you have another revision, the least expensive pre-made cable option in the US I've found is [this cable on Sweetwater](https://www.sweetwater.com/store/detail/0-COASTMidi--make-noise-0-coast-midi-cable-1-8-inch-trs-to-5-pin-midi) and is the cable I use. Sweetwater is a well-regarded musical instrument and equipment retailer, but be warned, their sales engineers are pretty enthusiastic...
+PicoGUS 2.0 boards purchased from official sellers come with the adapter, but if you have another revision, the least expensive pre-made cable option in the US I've found is [this cable on Sweetwater](https://www.sweetwater.com/store/detail/0-COASTMidi--make-noise-0-coast-midi-cable-1-8-inch-trs-to-5-pin-midi) and is the cable I use. Sweetwater is a well-regarded musical instrument and equipment retailer, but be warned, their sales engineers are pretty enthusiastic...
 
 # Tandy 3-Voice
 
