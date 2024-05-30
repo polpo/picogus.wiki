@@ -1,10 +1,10 @@
-If you've [purchased a PicoGUS 2.0 from my Tindie store](https://www.tindie.com/products/polpo/picogus-sound-card-emulator-for-isa-retro-pcs/) or [built your own with the design files in this repository](https://github.com/polpo/picogus/tree/main/hw-chipdown), here's how to get started.
+If you've purchased a PicoGUS 2.0 or built your own with the design files in this repository, here's how to get started.
 
 ![PicoGUS 2.0 PCB](https://github.com/polpo/picogus/assets/1544908/196bc9de-d70c-4a39-8c22-05590d4a27fa)
 
 ## Getting started
 
-If you purchased a PicoGUS 2.0 from my Tindie store, it should already be programmed with GUS firmware. If you've made your own or for some reason your PicoGUS is "bricked," program the PicoGUS with the firmware in the [latest release](https://github.com/polpo/picogus/releases). Hold the BOOTSEL button down on the PicoGUS while connecting the micro USB-B port to your computer, then drag the .uf2 file onto the "RPI-RP2" drive that appears on your computer.
+If you purchased a PicoGUS 2.0 from an official seller, it should already be programmed with GUS firmware. If you've made your own or for some reason your PicoGUS is "bricked," program the PicoGUS with the firmware in the [latest release](https://github.com/polpo/picogus/releases). Hold the BOOTSEL button down on the PicoGUS while connecting the micro USB-B port to your computer, then drag the .uf2 file onto the "RPI-RP2" drive that appears on your computer.
 
 ## External Ports
 
