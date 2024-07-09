@@ -52,9 +52,10 @@ Key:
 | 🟢 | Caero by Plant and EMF | |
 | 🟢 | Contrast by Oxygene | |
 | 🟢 | Crystal Dream II by Triton | |
-| 🟢 | DX Project by RealTech | |
 | 🟢 | Deesbab by Orange | |
 | 🟢 | Disgust by Camorra | |
+| 🟢 | Dope by Complex | |
+| 🟢 | DX Project by RealTech | |
 | 🟢 | Facts of Life (House part) by Witan | |
 | 🟢 | Fluid Motion by Valhalla | |
 | 🟢 | Genocyd by GMF | |
@@ -91,7 +92,6 @@ Key:
 | 🟢 | Xtal by Complex | |
 | 🟢 | bakkslide 7 by Hellcore & Omnicolour | |
 | 🟢 | cöncept by Ümlaüt Design | |
-| ⚠️ | Dope by Complex | Run `PGUSINIT /a 8` before running demo if audio hangs during playback. Newer firmware versions _should_ work perfectly |
 | ⚠️ | Huge Crowd by Orange and Nooon | Intro forces sample upload on DMA channel 1. If your PicoGUS is not set to DMA 1, you will get random noise in samples |
 | ⚠️ | te-2rb by tpolm | Some music playback slowdown |
 
@@ -101,7 +101,7 @@ Key:
 |---|---|---|
 | 🟢 | Fast Tracker 2.08 | |
 | 🟢 | Scream Tracker 3.21 | |
-| ⚠️ | Impulse Tracker 2.14 | Constantly changes sampling rate on the fly as channel count changes, can sometimes cause audible issues on *some* tracks. Newer firmware greatly improves this. |
+| ⚠️ | Impulse Tracker 2.14 | Constantly changes sampling rate on the fly as channel count changes, can sometimes cause audible issues on *some* tracks. Newer firmware greatly improves this. Using the `/gus44k` option for pgusinit works around this and has higher sound quality as well. |
 
 ## Music players
 
@@ -121,8 +121,8 @@ Many games use DMA for sample upload and/or streaming audio playback so are not 
 |---|---|---|
 | 🟢 | Blood | |
 | 🟢 | Descent | |
-| 🟢 | Doom | Use version 1.9. If sound effects stutter, use `pgusinit /d 8` |
-| 🟢 | Doom II | Use version 1.9. If sound effects stutter, use `pgusinit /d 8` |
+| 🟢 | Doom | Use version 1.9. If sound effects stutter, use `pgusinit /gusdma 8` |
+| 🟢 | Doom II | Use version 1.9. If sound effects stutter, use `pgusinit /gusdma 8` |
 | 🟢 | Duke Nukem 3D | | 
 | 🟢 | Epic Pinball | |
 | 🟢 | Jazz Jackrabbit | |
@@ -151,8 +151,7 @@ Most SB or AdLib supporting games work, but there are a few with issues or need 
 
 | Status | Name | Notes |
 |---|---|---|
-| 🟢 | 688 Attack Sub | Requires `/w` pgusinit option |
-| ⚠️ | Scream Tracker 2 | Noise in sound output (uses direct DAC mode) |
+| 🟢 | 688 Attack Sub | Requires `/oplwait` pgusinit option on fast machines |
 | ⚠️ | EdLib | Some instruments are "crunchy" sounding |
 | 🛑 | Duke Nukem II | ADPCM is not currently supported |
 | 🛑 | Tyrian | Fails to initialize the SB |
