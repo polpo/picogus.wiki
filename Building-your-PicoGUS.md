@@ -1,4 +1,10 @@
-**DISCLAIMER:** this project is in beta status! Please look at the [[Compatibility list]] to see how well the PicoGUS runs on various DOS programs. While I am developing the firmware to improve compatibility, this may be as good as things get with this version of the hardware! A new hardware revision or revisions may come in the future. That being said, this is an open source project and I am working out in the open. I don't want to stop people from building their own PicoGUS and enjoying what it has to offer today. If you want to make and use a PicoGUS with everything above in mind, here's a guide.
+This is a guide for building your own PicoGUS 1.2 board. If you want to buy a pre-made PicoGUS 2.0 board, they are available from these online stores:
+
+* [Joe's Computer Museum Shop](https://jcm-1.com/product/picogus-v2/) - in US 🇺🇸
+* [Serdashop](https://www.serdashop.com/PicoGUS) - in EU 🇪🇺
+* [Flamelily IT](https://shop.flamelily.co.uk/picogus) - in UK 🇬🇧
+
+But if you want to make your own 1.2 board? Continue on below!
 
 # Getting a PCB
 
@@ -77,9 +83,9 @@ Note that on the current hardware revision, the RESET line on the ISA connector 
 
 ![reset](https://user-images.githubusercontent.com/1544908/197694376-1f4b9ff7-45a9-48e8-8c7f-da72f6ea2886.jpg)
 
-Download the latest software release at https://github.com/polpo/picogus/releases. The UF2 file can be programmed by holding down the BOOTSEL button on the Pico while connecting it to a computer with a micro USB cable. Copy the `pg-gus.uf2` file to the drive that appears on your computer, which will self-eject once the file is copied.
+Download the latest software release at https://github.com/polpo/picogus/releases. The UF2 file can be programmed by holding down the BOOTSEL button on the Pico while connecting it to a computer with a micro USB cable. Copy the `picogus.uf2` file to the drive that appears on your computer, which will self-eject once the file is copied.
 
-`pg-adlib.uf2` for AdLib emulation and `pg-mpu.uf2` for MPU-401 emulation are also available to try out, but they are not as well tested. Once the Pico has been originally programmed, it can be reprogrammed from DOS with pgusinit.exe.
+Once the Pico has been originally programmed, the firmware can be upgraded from DOS with pgusinit.exe's `/flash` option.
 
 # Using your PicoGUS
 
