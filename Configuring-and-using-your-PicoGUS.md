@@ -4,9 +4,13 @@ Choose a free IRQ and DMA on your system. A single jumper sets the IRQ, and two 
 
 ![jumpers](https://user-images.githubusercontent.com/1544908/197695585-e54e5560-c1c1-41b9-8023-5f44b8ccc8c9.jpg)
 
+# Get the PicoGUS software
+
+The software release archive available at https://github.com/polpo/picogus/releases/latest includes the PGUSINIT.EXE program which will detect and initialize the PicoGUS. If running it reports success, your PicoGUS is working! If your card doesn't have the latest firmware, the archive includes the the `picogus.uf2` firmware file which can be programmed to the card with `pgusinit /flash picogus.uf2`. Run `pgusinit /?` to see options for the card's current mode, or `pgusinit /?? | more` to view options for all modes. The mode can be set with pgusinit's `/mode x` option, where `x` is the mode you want to use. Note that setting options on the card, including the selected mode, will revert back to the last saved setting between reboots unless you use the `/save` option to save the options to the card's flash.
+
 # GUS Emulation
 
-When the PicoGUS is loaded with the pg-gus.uf2 firmware, it is in GUS emulation mode. This is the most-developed emulation on the PicoGUS.
+This is the most-developed emulation on the PicoGUS. It can be selected by running `pgusinit /mode gus`.
 
 ## Install the GUS software and MIDI patches
 
@@ -26,13 +30,9 @@ Set the ULTRADIR environment variable to the installation directory, which shoul
 
 `SET ULTRADIR=C:\ULTRASND`
 
-## Run PGUSINIT.EXE
+## Run pgusinit
 
-The software release archive available at https://github.com/polpo/picogus/releases/latest includes the PGUSINIT.EXE program which will detect and initialize the PicoGUS. If running it reports success, your PicoGUS is working! The archive includes the .uf2 firmware files which can be used to switch modes using pgusinit’s /f option.
-
-PGUSINIT.EXE has an option, `/a n` to set the audio rendering buffer size. Tweaking this value may help with freezes or audio glitches in some programs.
-
-On a real GUS, you'd run ULTRINIT.EXE to initialize the card. Some versions of ULTRINIT do run on the PicoGUS, but I strongly recommend using PGUSINIT instead.
+On a real GUS, you'd run ULTRINIT.EXE to initialize the card. Some versions of ULTRINIT do run on the PicoGUS, but I strongly recommend using pgusinit instead. pgusinit will detect if your card's port setting matches your `ULTRASND` veriable. The card defaults to port 240, but if you need to use a different port, set it with the `/gusport x` option to pgusinit.
 
 ## Run some GUS software!
 
@@ -40,15 +40,19 @@ Pick a program from the [[Compatibility list]] page to run to put your PicoGUS t
 
 # Sound Blaster emulation
 
-When the PicoGUS is loaded with the pg-sb.uf2 firmware, it is in Sound Blaster 2.0 emulation mode. Most Sound Blaster and AdLib software will run. ADPCM is not supported, so Duke Nukem II will not have sampled audio without patching the game. Accuracy is not perfect, but is much better than SBOS... 😉
+Sound Blaster 2.0 emulation mode can be selected with the `/mode sb` option in pgusinit. Most Sound Blaster and AdLib software will run. ADPCM is not supported, so Duke Nukem II will not have sampled audio without patching the game. Accuracy is not perfect, but is much better than SBOS... 😉
 
 At the recommended settings for Sound Blaster of port 220, DMA 1, and IRQ 5, set the following BLASTER environment variable:
 
 `SET BLASTER=A220 I5 D1 T3`
 
+## AdLib emulation
+
+AdLib works great in Sound Blaster mode, but there's also a standalone AdLib mode that can be selected with the `/mode adlib` pgusinit option. Serial mouse emulation is available in AdLib mode but not Sound Blaster mode due to IRQ limitations (see below).
+
 # MPU-401 emulation
 
-When the PicoGUS is loaded with the pg-mpu.uf2 firmware, it is in MPU-401 emulation mode. Intelligent mode for all known titles is supported, and UART mode should work everywhere.
+MPU-401 emulation mode can be selected with the `/mode mpu` pgusinit option. Intelligent mode for all known titles is supported, and UART mode should work everywhere.
 
 The MIDI output port uses the [MIDI TRS "Type A" standard](https://minimidi.world/) (note that the TRS cables that come with the Orpheus and PCMIDI cards from [PCMIDI.eu](https://pcmidi.eu) are "Type B" and will _not_ work on PicoGUS). Cables to the "Type A" standard have the following wiring:
 
@@ -58,18 +62,30 @@ PicoGUS 2.0 boards purchased from official sellers come with the adapter, but if
 
 # Tandy 3-Voice
 
-When the PicoGUS is loaded with the pg-tandy.uf2 firmware, it is in Tandy 3-Voice emulation mode.
+Tandy 3-Voice emulation mode is selected with the `/mode tandy` option for pgusinit.
 
-This emulation is on port 2C0h by default, to avoid conflicts or masked IO on the default Tandy port of 0C0h in non-Tandy systems. This is the same alternate port that [Matze79's "TNDY" card](https://www.vogons.org/viewtopic.php?f=62&t=54249) can use. Use the [TNDY driver program](https://github.com/JKnipperts/TNDY) to redirect port 0C0h to 2C0h. Also [many games need to be patched](https://www.vogons.org/viewtopic.php?t=77679) to allow for Tandy sound on non-Tandy systems with CGA, EGA, or VGA graphics. Note that this mode has not received much optimization, so accuracy and compatibility can be improved.
+This emulation is on port 2C0h by default, to avoid conflicts or masked IO on the default Tandy port of 0C0h in non-Tandy systems. This is the same alternate port that [Matze79's "TNDY" card](https://www.vogons.org/viewtopic.php?f=62&t=54249) can use. Use the [TNDY driver program](https://github.com/JKnipperts/TNDY) to redirect port 0C0h to 2C0h. Also [many games need to be patched](https://www.vogons.org/viewtopic.php?t=77679) to allow for Tandy sound on non-Tandy systems with CGA, EGA, or VGA graphics. Note that this mode has not received much optimization, so accuracy and compatibility can be improved. If you have a pre-AT system, the default Tandy port can be set with by using the `/tandyport c0` option for pgusinit.
+
+Serial mouse emulation is available in Tandy mode (see below).
 
 # CMS/Game Blaster
 
-When the PicoGUS is loaded with the pg-cms.uf2 firmware, it is in CMS/Game Blaster emulation mode.
+CMS/Game Blaster emulation mode is selected with the `/mode cms` option for pgusinit.
 
-This emulation is on port 220h by default. If that conflicts with an existing Sound Blaster compatible card in your system, the base port can be changed with `pgusinit.exe`.
+This emulation is on port 220h by default. If that conflicts with an existing Sound Blaster compatible card in your system, the base port can be changed with the `/cmsport x` option for pgusinit.
+
+Serial mouse emulation is available in CMS mode (see below).
 
 # Gameport Joystick
 
 A USB joystick can be connected to the PicoGUS, which can emulate a gameport joystick. PicoGUS 2.0 has a USB-A port and joysticks can be directly connected. Earlier versions of PicoGUS need a powered USB OTG adapter or hub to connect the joystick to the Pico's micro USB-B port.
 
-Currently Xbox 360-style Xinput and Sony DualShock 4 gamepads are supported. Support for more joysticks is planned. The left stick and d-pad  and A/B or cross/circle buttons are mapped to the first gameport joystick, and the right stick and X/Y or square/triangle buttons are mapped to the second gameport joytick.
+Currently Xbox 360-style Xinput and Sony DualShock 4 gamepads are supported. Support for more joysticks is planned. The left stick and d-pad  and A/B or cross/circle buttons are mapped to the first gameport joystick, and the right stick and X/Y or square/triangle buttons are mapped to the second gameport joystick.
+
+Joystick emulation is disabled by default, and can be enabled by passing `/joy 1` to pgusinit.
+
+# Serial Mouse
+
+Any standard USB mouse can be plugged into the PicoGUS, emulating a serial mouse. This emulation has a configurable report rate defaulting to 60Hz so the emulated serial mouse is much smoother and more responsive than a real serial mouse. It also supports configurable sensitivity and protocol support, including Microsoft, Logitech, Mouse Systems, and Intellimouse with wheel support. Note that being a serial port, this does use an IRQ so the IRQ jumper on the PicoGUS must be set to IRQ 4 or 3 depending on which serial port is configured, or use a mouse driver like ctmouse that can use a custom IRQ. Serial mouse can be emulated simultaneously with sound card modes that do not require IRQ such as AdLib, CMS, and Tandy (MPU coming in future firmware for games that don't need MPU IRQ).
+
+The emulated serial port can be set with pgusinit's `/mousecom x` option.
