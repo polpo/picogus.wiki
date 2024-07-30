@@ -8,7 +8,21 @@ Choose a free IRQ and DMA on your system. A single jumper sets the IRQ, and two 
 
 The software release archive available at https://github.com/polpo/picogus/releases/latest includes the PGUSINIT.EXE program which will detect and initialize the PicoGUS. If running it reports success, your PicoGUS is working! If your card doesn't have the latest firmware, the archive includes the the `picogus.uf2` firmware file which can be programmed to the card with `pgusinit /flash picogus.uf2`. Run `pgusinit /?` to see options for the card's current mode, or `pgusinit /?? | more` to view options for all modes. The mode can be set with pgusinit's `/mode x` option, where `x` is the mode you want to use. Note that setting options on the card, including the selected mode, will revert back to the last saved setting between reboots unless you use the `/save` option to save the options to the card's flash.
 
-# GUS Emulation
+# Emulation modes
+
+The PicoGUS can be used in several different emulation modes, switchable with the `/mode` option to pgusinit. Some features are only available in certain modes due to resource constraints.
+
+| feature →<br>mode ↓ | GUS | SB DSP | OPL2 | MPU-401 | MPU-401 IRQ | Tandy 3-voice | CMS/Game Blaster | serial mouse | joystick |
+| --- | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: |
+| **GUS mode**   | ✅  | ❌      | ❌   | ✅      | ❌          | ❌             | ❌               | ❌            | ✅       |
+| **SB mode**    | ❌  | ✅      | ✅   | ✅      | ❌          | ❌             | ❌               | ❌            | ✅       |
+| **AdLib mode** | ❌  | ❌      | ✅   | ✅      | ❌          | ❌             | ❌               | ✅            | ✅       |
+| **MPU mode**   | ❌  | ❌      | ❌   | ✅      | ✅          | ❌             | ❌               | ❌            | ✅       |
+| **Tandy mode** | ❌  | ❌      | ❌   | ✅      | ❌          | ✅             | ❌               | ✅            | ✅       |
+| **CMS mode**   | ❌  | ❌      | ❌   | ✅      | ❌          | ❌             | ✅               | ✅            | ✅       |
+| **USB mode**   | ❌  | ❌      | ❌   | ✅      | ❌          | ❌             | ❌               | ✅            | ✅       |
+
+# Gravis Ultrasound (GUS) mode
 
 This is the most-developed emulation on the PicoGUS. It can be selected by running `pgusinit /mode gus`.
 
@@ -38,7 +52,7 @@ On a real GUS, you'd run ULTRINIT.EXE to initialize the card. Some versions of U
 
 Pick a program from the [[Compatibility list]] page to run to put your PicoGUS through its paces!
 
-# Sound Blaster emulation
+# Sound Blaster mode
 
 Sound Blaster 2.0 emulation mode can be selected with the `/mode sb` option in pgusinit. Most Sound Blaster and AdLib software will run. ADPCM is not supported, so Duke Nukem II will not have sampled audio without patching the game. Accuracy is not perfect, but is much better than SBOS... 😉
 
@@ -46,13 +60,13 @@ At the recommended settings for Sound Blaster of port 220, DMA 1, and IRQ 5, set
 
 `SET BLASTER=A220 I5 D1 T3`
 
-## AdLib emulation
+## AdLib mode
 
 AdLib works great in Sound Blaster mode, but there's also a standalone AdLib mode that can be selected with the `/mode adlib` pgusinit option. Serial mouse emulation is available in AdLib mode but not Sound Blaster mode due to IRQ limitations (see below).
 
-# MPU-401 emulation
+# MPU-401 mode
 
-MPU-401 emulation mode can be selected with the `/mode mpu` pgusinit option. Intelligent mode for all known titles is supported, and UART mode should work everywhere.
+MPU-401 emulation mode can be selected with the `/mode mpu` pgusinit option. This mode fully emulates MPU-401 with intelligent mode and interrupts (titles on [this list](https://github.com/bjt42/softmpu/wiki/Compatible-Intelligent-Mode-Games) marked with a 1 need interrupts). If you do not need interrupts, a more basic MPU-401 emulation not supporting interrupts is in all other PicoGUS modes, enabling simultaneous MIDI output and sound effects. To disable MPU-401 emulation if it conflicts with another sound card in your system, use the `/mpuport 0` option in pgusinit.
 
 The MIDI output port uses the [MIDI TRS "Type A" standard](https://minimidi.world/) (note that the TRS cables that come with the Orpheus and PCMIDI cards from [PCMIDI.eu](https://pcmidi.eu) are "Type B" and will _not_ work on PicoGUS). Cables to the "Type A" standard have the following wiring:
 
@@ -60,7 +74,7 @@ The MIDI output port uses the [MIDI TRS "Type A" standard](https://minimidi.worl
 
 PicoGUS 2.0 boards purchased from official sellers come with the adapter, but if you have another revision, the least expensive pre-made cable option in the US I've found is [this cable on Sweetwater](https://www.sweetwater.com/store/detail/0-COASTMidi--make-noise-0-coast-midi-cable-1-8-inch-trs-to-5-pin-midi) and is the cable I use. Sweetwater is a well-regarded musical instrument and equipment retailer, but be warned, their sales engineers are pretty enthusiastic...
 
-# Tandy 3-Voice
+# Tandy mode
 
 Tandy 3-Voice emulation mode is selected with the `/mode tandy` option for pgusinit.
 
@@ -68,13 +82,19 @@ This emulation is on port 2C0h by default, to avoid conflicts or masked IO on th
 
 Serial mouse emulation is available in Tandy mode (see below).
 
-# CMS/Game Blaster
+# CMS mode
 
 CMS/Game Blaster emulation mode is selected with the `/mode cms` option for pgusinit.
 
 This emulation is on port 220h by default. If that conflicts with an existing Sound Blaster compatible card in your system, the base port can be changed with the `/cmsport x` option for pgusinit.
 
+Why not support CMS in Sound Blaster mode? There are no titles that support simultaneous CMS music and SB digital sound, and some older titles cannot detect CMS when an SB card is present.
+
 Serial mouse emulation is available in CMS mode (see below).
+
+# USB mode
+
+A special mode for supporting serial mouse and joystick emulation independent of any other sound card emulation modes.
 
 # Gameport Joystick
 
