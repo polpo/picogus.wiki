@@ -14,16 +14,20 @@ Key:
 | Status | Platform | Chipset Name | Notes |
 |---|---|---|---|
 | 🟢 | Slot 1/Socket 370 | [VIA Apollo Pro 133A](https://theretroweb.com/chipsets/671) | |
-| 🟢 | Slot 1/Socket 370 | [Intel 440BX](https://theretroweb.com/chipsets/283) | |
+| ⚠️ | Slot 1/Socket 370 | [VIA Apollo Pro](https://theretroweb.com/chipsets/503) | Issues with DMA |
+| 🟢 | Slot 1/Socket 370 | [Intel 440BX](https://theretroweb.com/chipsets/283) | Some reports of incompatibility I haven't reproduced |
 | 🟢 | Socket 8 | [450KX](https://theretroweb.com/chipsets/279) | |
 | 🟢 | Super Socket 7 | [ALi Aladdin V](https://theretroweb.com/chipsets/180) | |
-| ⚠️ | Super Socket 7 | [VIA VT82C598MVP (MVP3)](https://theretroweb.com/chipsets/495) | *Note that the only issues are with GUS emulation mode, and this chipset also has poor compatibility with a real GUS. DMA is affected in games like Doom. |
+| ⚠️ | Super Socket 7 | [VIA VT82C598MVP (MVP3)](https://theretroweb.com/chipsets/495) | *Note* that the only issues are with GUS emulation mode. DMA is affected in games like Doom.  _Note_: real GUS has same issue |
 | ⚠️ | Super Socket 7 | [SiS 530/5595 (Sinbad)](https://theretroweb.com/chipsets/428) | Random hangs/crashes in GUS mode |
-| 🛑 | Vortex86 | Icop Vortex86-6071 | Does not work at all |
+| ⚠️ | Vortex86 | Icop Vortex86-6071 | Ensure ISA bus timing is in spec. Boards with this SoC have very flexible ISA settings. |
 | 🟢 | Socket 7 | [Intel 430FX](https://theretroweb.com/chipsets/274) | Primary dev platform for PicoGUS. [One reported Gateway 2000 OEM motherboard](https://github.com/polpo/picogus/issues/13) with a fixed ISA bus speed of 11MHz does not work. |
 | 🟢 | Socket 7 | [Intel 430VX](https://theretroweb.com/chipsets/277) | Primary dev platform for PicoGUS |
 | 🟢 | Socket 7 | [Intel 430TX](https://theretroweb.com/chipsets/278) | |
-| 🛑 | Socket 3 (486) | [SiS 85C496/497](https://theretroweb.com/chipsets/417) | Issues with IRQ: no sound in Doom, the "Dope" demo, no music in Jazz Jackrabbit, etc. |
+85C471
+| ⚠️ | Socket 3 (486) | [SiS 85C471/407](https://theretroweb.com/chipsets/416) | A few hangs in IRQ timing sensitive titles. _Note_: real GUS has same issue |
+| 🟢 | Socket 3 (486) | [OPTi 82C895](https://theretroweb.com/chipsets/400) | |
+| 🟢 | Socket 3 (486) | [SiS 85C496/497](https://theretroweb.com/chipsets/417) | |
 | 🟢 | Socket 3 (486) | [VIA VT82C486 (GMC)](https://theretroweb.com/chipsets/485) | |
 | 🟢 | Socket 2 (486) | [SiS 85C460](https://theretroweb.com/chipsets/414) | |
 | 🟢 | Socket 2 (486) | [UMC UM8498/8496](https://theretroweb.com/chipsets/467) | |
@@ -33,8 +37,8 @@ Key:
 | ⚠️ | 386SX SoC | [ALi M6117D](https://theretroweb.com/chipsets/182) | used in Hand386 & single board computers, some GUS titles have issues |
 | ⚠️ | 286/386SX | [OPTi 82C295](https://theretroweb.com/chipsets/365) | Random hangs/crashes in GUS mode |
 | 🟢 | 286/386SX | [Chips & Technologies CS8221 (NEAT)](https://theretroweb.com/chipsets/214) | |
-| 🛑 | 286 | [IBM PC/AT 5170](https://en.wikipedia.org/wiki/IBM_Personal_Computer_AT) | PicoGUS is too slow to deassert IOCHRDY, may be fixable |
-| 🛑 | 8088 | [IBM PC 5150](https://en.wikipedia.org/wiki/IBM_Personal_Computer) | PicoGUS is too slow to deassert IOCHRDY, may be fixable |
+| 🟢 | 286 | [IBM PC/AT 5170](https://en.wikipedia.org/wiki/IBM_Personal_Computer_AT) | |
+| 🟢 | 8088 | [IBM PC 5150](https://en.wikipedia.org/wiki/IBM_Personal_Computer) | |
 
 # Gravis Ultrasound
 
@@ -110,7 +114,7 @@ Key:
 | 🟢 | CapaMod |  |
 | 🟢 | DOSMid | Run ultramid before starting, use `/gus` option |
 | 🟢 | Mod Master XT |  |
-| ⚠️ | Cubic Player | Some reports of freezing, need to investigate further. It runs perfectly on the machines I've tested it on with the exception of the Hand386... |
+| 🟢 | Cubic Player |  |
 | 🛑 | Gravis PlayMIDI | Corrupted samples, hangs during playback |
 
 ## Games
