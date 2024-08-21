@@ -6,7 +6,9 @@ Choose a free IRQ and DMA on your system. A single jumper sets the IRQ, and two 
 
 # Get the PicoGUS software
 
-The software release archive available at https://github.com/polpo/picogus/releases/latest includes the PGUSINIT.EXE program which will detect and initialize the PicoGUS. If running it reports success, your PicoGUS is working! If your card doesn't have the latest firmware, the archive includes the the `picogus.uf2` firmware file which can be programmed to the card with `pgusinit /flash picogus.uf2`. Run `pgusinit /?` to see options for the card's current mode, or `pgusinit /?? | more` to view options for all modes. The mode can be set with pgusinit's `/mode x` option, where `x` is the mode you want to use. Note that setting options on the card, including the selected mode, will revert back to the last saved setting between reboots unless you use the `/save` option to save the options to the card's flash.
+The software release archive available at https://github.com/polpo/picogus/releases/latest includes the PGUSINIT.EXE program which will detect and initialize the PicoGUS. If running it reports success, your PicoGUS is working! If get a message like "ERROR: PicoGUS card using protocol 2, needs 3" that means your card doesn't have the latest firmware and should be upgaded by running `pgusinit /flash picogus.uf2`.
+
+Run `pgusinit /?` to see options for the card's current mode, or `pgusinit /?? | more` to view options for all modes. The mode can be set with pgusinit's `/mode x` option, where `x` is the mode you want to use. Note that setting options on the card, including the selected mode, will revert back to the last saved setting between reboots unless you use the `/save` option to save the options to the card's flash.
 
 # Emulation modes
 
@@ -28,7 +30,7 @@ This is the most-developed emulation on the PicoGUS. It can be selected by runni
 
 ## Install the GUS software and MIDI patches
 
-[Download the GUS v4.11 software installation .zip](https://picog.us/ultrasnd.zip) and extract to `C:\ULTRASND` on your DOS machine.
+[Download the GUS v4.11 software installation .zip](https://picog.us/ultrasnd.zip) and extract to `C:\ULTRASND` on your DOS machine. Note: the setup program that comes with the GUS installation is not compatible with PicoGUS and shouldn't be run. Instead set the environment variables described below:
 
 ## Set the ULTRASND and ULTRADIR environment variable
 
