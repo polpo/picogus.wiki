@@ -29,7 +29,7 @@ To disable this automatic disc advance feature, run `pgusinit /cdauto 0`.
 
 ### Listing and selecting images
 
-Images can also be listed and selected with pgusinit. To list all images on the currently inserted USB drive, run `pgusinit /cdlist`. It will show all images with an index number and an asterisk next to the currently mounted image.
+Images can also be listed and selected with pgusinit (even in a Windows 9x DOS prompt). To list all images on the currently inserted USB drive, run `pgusinit /cdlist`. It will show all images with an index number and an asterisk next to the currently mounted image.
 
 To select a different image, run `pgusinit /cdload n` where `n` is the number next to the image you want to mount. If there is an error mounting the image (malformed cue sheet, improperly named bin file, corrupt iso, etc.), pgusinit will tell you. If you want to eject the currently mounted image and not mount a new image, run `pgusinit /cdload 0`.
 
