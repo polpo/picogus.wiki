@@ -6,7 +6,7 @@ CD-ROM emulation is available in Sound Blaster and USB modes with [PicoGUS firmw
 
 # Preparing the USB drive
 
-Use a good-quality fast USB drive. Some drives do not have good performance with the TinyUSB library used on PicoGUS and you will experience choppy/stuttering CD-ROM audio playback. If you experience this re-format the drive or try another brand. Only use "USB sticks" – larger disc enclosures are too power hungry and will trip the resettable fuse on the PicoGUS's USB port.
+Use a good-quality fast USB drive. Some drives do not have good performance with the TinyUSB library used on PicoGUS and you will experience choppy/stuttering CD-ROM audio playback. If you experience this re-format the drive or try another brand. Only use "USB sticks" – larger drive enclosures are too power hungry and will trip the resettable fuse on the PicoGUS's USB port.
 
 Only drives formatted with FAT32 are supported. exFAT is not supported. Freshly format the drive and keep it clear of other data to prevent file fragmentation – performance will degrade on highly fragmented disc images. Copy your drive images in either ISO or BIN/CUE format to the root of the USB drive – subdirectories are not supported. Up to 100 images per drive are technically supported, but performance may degrade as more images are added.
 
