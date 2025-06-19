@@ -14,15 +14,14 @@ Run `pgusinit /?` to see options for the card's current mode, or `pgusinit /?? |
 
 The PicoGUS can be used in several different emulation modes, switchable with the `/mode` option to pgusinit. Some features are only available in certain modes due to resource constraints.
 
-| feature →<br>mode ↓ | GUS | SB DSP | OPL2 | MPU-401 | MPU-401 IRQ | Tandy 3-voice | CMS/Game Blaster | serial mouse | joystick |
-| --- | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: |
-| **GUS mode**   | ✅  | ❌      | ❌   | ✅      | ❌          | ❌             | ❌               | ❌            | ✅       |
-| **SB mode**    | ❌  | ✅      | ✅   | ✅      | ❌          | ❌             | ❌               | ❌            | ✅       |
-| **AdLib mode** | ❌  | ❌      | ✅   | ✅      | ❌          | ❌             | ❌               | ✅            | ✅       |
-| **MPU mode**   | ❌  | ❌      | ❌   | ✅      | ✅          | ❌             | ❌               | ❌            | ✅       |
-| **Tandy mode** | ❌  | ❌      | ❌   | ✅      | ❌          | ✅             | ❌               | ✅            | ✅       |
-| **CMS mode**   | ❌  | ❌      | ❌   | ✅      | ❌          | ❌             | ✅               | ✅            | ✅       |
-| **USB mode**   | ❌  | ❌      | ❌   | ✅      | ❌          | ❌             | ❌               | ✅            | ✅       |
+| feature →<br>mode ↓ | GUS | SB DSP | OPL2 | MPU-401 | MPU-401 IRQ | Tandy 3-voice | CMS/Game Blaster | serial mouse | joystick | CD-ROM |
+| --- | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: |
+| **GUS mode**   | ✅  | ❌      | ❌   | ✅      | ❌          | ❌             | ❌               | ❌            | ✅       | ❌ |
+| **SB mode**    | ❌  | ✅      | ✅   | ✅      | ❌          | ❌             | ❌               | ❌            | ✅       | ✅ |
+| **AdLib mode** | ❌  | ❌      | ✅   | ✅      | ❌          | ❌             | ❌               | ✅            | ✅       | ❌ |
+| **MPU mode**   | ❌  | ❌      | ❌   | ✅      | ✅          | ❌             | ❌               | ❌            | ✅       | ❌ |
+| **PSG mode**   | ❌  | ❌      | ❌   | ✅      | ❌          | ✅             | ✅               | ✅            | ✅       | ❌ |
+| **USB mode**   | ❌  | ❌      | ❌   | ✅      | ❌          | ❌             | ❌               | ✅            | ✅       | ✅ |
 
 # Gravis Ultrasound (GUS) mode
 
@@ -76,27 +75,22 @@ The MIDI output port uses the [MIDI TRS "Type A" standard](https://minimidi.worl
 
 PicoGUS 2.0 boards purchased from official sellers come with the adapter, but if you have another revision, the least expensive pre-made cable option in the US I've found is [this cable on Sweetwater](https://www.sweetwater.com/store/detail/0-COASTMidi--make-noise-0-coast-midi-cable-1-8-inch-trs-to-5-pin-midi) and is the cable I use. Sweetwater is a well-regarded musical instrument and equipment retailer, but be warned, their sales engineers are pretty enthusiastic...
 
-# Tandy mode
+# PSG (Programmable Sound Generator) mode
 
-Tandy 3-Voice emulation mode is selected with the `/mode tandy` option for pgusinit.
+Tandy 3-Voice emulation and CMS emulation is selected with the `/mode tandy` option for pgusinit.
 
-This emulation is on port 2C0h by default, to avoid conflicts or masked IO on the default Tandy port of 0C0h in non-Tandy systems. This is the same alternate port that [Matze79's "TNDY" card](https://www.vogons.org/viewtopic.php?f=62&t=54249) can use. Use the [TNDY driver program](https://github.com/JKnipperts/TNDY) to redirect port 0C0h to 2C0h. Also [many games need to be patched](https://www.vogons.org/viewtopic.php?t=77679) to allow for Tandy sound on non-Tandy systems with CGA, EGA, or VGA graphics. Note that this mode has not received much optimization, so accuracy and compatibility can be improved. If you have a pre-AT system, the default Tandy port can be set with by using the `/tandyport c0` option for pgusinit.
+Tandy emulation is on port 2C0h by default, to avoid conflicts or masked IO on the default Tandy port of 0C0h in non-Tandy systems. This is the same alternate port that [Matze79's "TNDY" card](https://www.vogons.org/viewtopic.php?f=62&t=54249) can use. Use the [TNDY driver program](https://github.com/JKnipperts/TNDY) to redirect port 0C0h to 2C0h. Also [many games need to be patched](https://www.vogons.org/viewtopic.php?t=77679) to allow for Tandy sound on non-Tandy systems with CGA, EGA, or VGA graphics. Note that this mode has not received much optimization, so accuracy and compatibility can be improved. If you have a pre-AT system, the default Tandy port can be set with by using the `/tandyport c0` option for pgusinit.
 
-Serial mouse emulation is available in Tandy mode (see below).
-
-# CMS mode
-
-CMS/Game Blaster emulation mode is selected with the `/mode cms` option for pgusinit.
-
-This emulation is on port 220h by default. If that conflicts with an existing Sound Blaster compatible card in your system, the base port can be changed with the `/cmsport x` option for pgusinit.
+CMS/Game Blaster emulation is on port 220h by default. If that conflicts with an existing Sound Blaster compatible card in your system, the base port can be changed with the `/cmsport x` option for pgusinit. Setting `/cmsport 0` disables it completely.
 
 Why not support CMS in Sound Blaster mode? There are no titles that support simultaneous CMS music and SB digital sound, and some older titles cannot detect CMS when an SB card is present.
 
-Serial mouse emulation is available in CMS mode (see below).
+Serial mouse emulation is available in PSG mode (see below).
+
 
 # USB mode
 
-A special mode for supporting serial mouse and joystick emulation independent of any other sound card emulation modes.
+A special mode for supporting serial mouse, joystick, and CD-ROM emulation independent of any other sound card emulation modes. MPU-401 emulation is also available in USB mode.
 
 # Gameport Joystick
 
