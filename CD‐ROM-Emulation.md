@@ -58,7 +58,7 @@ MSCDEX /D:MSCD000
 
 ### Windows 9x
 
-The Panasonic CD-ROM driver built into Windows 95 and 98 does not work with PicoGUS, but the [Creative Labs driver](https://picog.us/drivers/56X_95.zip) works. To install, open Control Panel and use the Add New Hardware wizard and say you want to select the from a list. Select CD-ROM controllers, select Have Disk and find where you extracted the driver zip file. The driver is named "Creative MKE CD-ROM Drive"
+The Panasonic CD-ROM driver built into Windows 95 and 98 does not work with PicoGUS, but the [Creative Labs driver](https://picog.us/drivers/sbcddw95.zip) works. To install, open Control Panel and use the Add New Hardware wizard and say you want to select the from a list. Select CD-ROM controllers, select Have Disk and find where you extracted the driver zip file. The driver is named "Creative MKE CD-ROM Drive"
 
 <img src="https://github.com/user-attachments/assets/dd7c82fe-f4c0-401d-84ba-b7ddd1e98c36" width="66%">
 
