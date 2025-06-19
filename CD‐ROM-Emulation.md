@@ -33,6 +33,9 @@ Images can also be listed and selected with pgusinit. To list all images on the 
 
 To select a different image, run `pgusinit /cdload n` where `n` is the number next to the image you want to mount. If there is an error mounting the image (malformed cue sheet, improperly named bin file, corrupt iso, etc.), pgusinit will tell you. If you want to eject the currently mounted image and not mount a new image, run `pgusinit /cdload 0`.
 
+<img src="https://github.com/user-attachments/assets/bc90342f-d845-44fe-bad0-550f2da64a82" width="66%">
+
+
 # Installing CD-ROM drivers
 
 PicoGUS emulates the Panasonic/MKE interface and has been tested in DOS and Windows 9x. By default, the emulated interface is on port 250h which can be changed with `pgusinit /cdport xxx`.
@@ -55,9 +58,17 @@ MSCDEX /D:MSCD000
 
 ### Windows 9x
 
-The Panasonic CD-ROM driver built into Windows 95 and 98 does not work with PicoGUS, but the [Creative Labs driver](https://picog.us/drivers/56X_95.zip) works. To install, open Control Panel and use the Add New Hardware wizard and say you want to select the driver to install. Select Have Disk and find where you extracted the driver zip file.
+The Panasonic CD-ROM driver built into Windows 95 and 98 does not work with PicoGUS, but the [Creative Labs driver](https://picog.us/drivers/56X_95.zip) works. To install, open Control Panel and use the Add New Hardware wizard and say you want to select the from a list. Select CD-ROM controllers, select Have Disk and find where you extracted the driver zip file. The driver is named "Creative MKE CD-ROM Drive"
+
+<img src="https://github.com/user-attachments/assets/dd7c82fe-f4c0-401d-84ba-b7ddd1e98c36" width="50%">
+
+<img src="https://github.com/user-attachments/assets/b50e79c8-f649-4c76-ad8e-1ee0a3b6e446" width="50%">
+
+<img src="https://github.com/user-attachments/assets/80514128-666b-4111-860c-8987cef145b7" width="50%">
 
 After you have installed the driver, say no to the prompt to shut down your computer, because you will need to change the port configuration. Go into device manager and open the Panasonic CD-ROM interface and go to the Resources tab. There, change the IO port range to 250-253 (or a different port if you configured your PicoGUS to use a non-default CD interface port).
+
+<img src="https://github.com/user-attachments/assets/16c6ea0d-36be-4586-9025-7b1fb9f03919" width="75%">
 
 # Known limitations
 
