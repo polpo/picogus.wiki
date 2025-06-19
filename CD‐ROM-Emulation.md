@@ -16,7 +16,7 @@ If you have a PicoGUS 2.0, just plug in your drive. USB hubs are supported (with
 
 ### Automatic image mounting/switching
 
-PicoGUS features automatic image handling so you can manage images without a software utility. Once PicoGUS is on and in a mode supporting CD-ROM (either SB or USB mode), it will automatically mount the first disc image on the USB drive. If you pull the USB stick, it will eject the virtual disc and if you insert a new drive it will automatically mount the first image on that drive. If you insert *the same USB drive*, by default PicoGUS will mount the next disc image on the drive. This way you can put in the next disc for multi-CD games without leaving the game. Just make sure your disc images are named accordingly, for example:
+PicoGUS features automatic image handling so you can manage images without a software utility. Once PicoGUS is on and in a mode supporting CD-ROM (either SB or USB mode), it will automatically mount the first disc image (sorted alphabetically) on the USB drive. If you pull the USB stick, it will eject the virtual disc and if you insert a new drive it will automatically mount the first image on that drive. If you insert *the same USB drive*, by default PicoGUS will mount the next disc image on the drive. This way you can put in the next disc for multi-CD games without leaving the game. Just make sure your disc images are named accordingly, for example:
 
 ```
 Phantasmagoria (Disc 1).iso
