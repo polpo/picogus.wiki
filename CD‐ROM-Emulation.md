@@ -4,6 +4,8 @@ CD-ROM emulation on the PicoGUS emulates a [Panasonic/MKE interface and drive](h
 
 CD-ROM emulation is available in Sound Blaster and USB modes with [PicoGUS firmware v3.0.0 and higher](https://github.com/polpo/picogus/releases/). Sound Blaster mode really pushes the limit of the RP2040: it mixes CD audio, SB DSP, and OPL sound while simultaneously supporting CD data and MPU-401 emulation. The emulated drive is approximately 2x speed in SB mode and 3x-4x speed in USB mode. CD audio playback works in both SB and USB modes. Disc images can be swapped on the fly with pgusinit, and multi-disc games are supported by removing and reinserting the USB drive to advance the current disc image.
 
+Because CD-ROM emulation is only available in SB and USB modes, the PicoGUS has to be in one of those modes at system boot so the drivers can load correctly. You can save the mode to the card to ensure this by running `pgusinit /mode usb /save` or `pgusinit /mode sb /save`. 
+
 # Preparing the USB drive
 
 Use a good-quality fast USB drive. Some drives do not have good performance with the TinyUSB library used on PicoGUS and you will experience choppy/stuttering CD-ROM audio playback. If you experience this re-format the drive or try another brand. Only use "USB sticks" – larger drive enclosures are too power hungry and will trip the resettable fuse on the PicoGUS's USB port.
