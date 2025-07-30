@@ -6,6 +6,11 @@ CD-ROM emulation is available in Sound Blaster and USB modes with [PicoGUS firmw
 
 Because CD-ROM emulation is only available in SB and USB modes, the PicoGUS has to be in one of those modes at system boot so the drivers can load correctly. You can save the mode to the card to ensure this by running `pgusinit /mode usb /save` or `pgusinit /mode sb /save`. 
 
+[vswitchzero has a great video walkthrough on using PicoGUS's CD-ROM Emulation.](https://www.youtube.com/watch?v=08IPnmvuatw)
+
+[<img src="https://img.youtube.com/vi/08IPnmvuatw/hqdefault.jpg" width=400>](https://www.youtube.com/watch?v=08IPnmvuatw)
+
+
 # Preparing the USB drive
 
 Use a good-quality fast USB drive. Some drives do not have good performance with the TinyUSB library used on PicoGUS and you will experience choppy/stuttering CD-ROM audio playback. If you experience this re-format the drive or try another brand. Only use "USB sticks" – larger drive enclosures are too power hungry and will trip the resettable fuse on the PicoGUS's USB port.
