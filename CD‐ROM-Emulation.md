@@ -8,7 +8,7 @@ Because CD-ROM emulation is only available in SB and USB modes, the PicoGUS has 
 
 [vswitchzero has a great video walkthrough on using PicoGUS's CD-ROM Emulation.](https://www.youtube.com/watch?v=08IPnmvuatw)
 
-[<img src="https://img.youtube.com/vi/08IPnmvuatw/hqdefault.jpg" width=400>](https://www.youtube.com/watch?v=08IPnmvuatw)
+[<img src="https://i3.ytimg.com/vi/08IPnmvuatw/maxresdefault.jpg" width=400>](https://www.youtube.com/watch?v=08IPnmvuatw)
 
 
 # Preparing the USB drive
