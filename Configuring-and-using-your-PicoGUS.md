@@ -14,14 +14,14 @@ Run `pgusinit /?` to see options for the card's current mode, or `pgusinit /?? |
 
 The PicoGUS can be used in several different emulation modes, switchable with the `/mode` option to pgusinit. Some features are only available in certain modes due to resource constraints.
 
-| feature →<br>mode ↓ | GUS | SB DSP | OPL2 | MPU-401 | MPU-401 IRQ | Tandy 3-voice | CMS/Game Blaster | serial mouse | joystick | CD-ROM |
-| --- | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: |
-| **GUS mode**   | ✅  | ❌      | ❌   | ✅      | ❌          | ❌             | ❌               | ❌            | ✅       | ❌ |
-| **SB mode**    | ❌  | ✅      | ✅   | ✅      | ❌          | ❌             | ❌               | ❌            | ✅       | ✅ |
-| **AdLib mode** | ❌  | ❌      | ✅   | ✅      | ❌          | ❌             | ❌               | ✅            | ✅       | ❌ |
-| **MPU mode**   | ❌  | ❌      | ❌   | ✅      | ✅          | ❌             | ❌               | ❌            | ✅       | ❌ |
-| **PSG mode**   | ❌  | ❌      | ❌   | ✅      | ❌          | ✅             | ✅               | ✅            | ✅       | ❌ |
-| **USB mode**   | ❌  | ❌      | ❌   | ✅      | ❌          | ❌             | ❌               | ✅            | ✅       | ✅ |
+| feature →<br>mode ↓ | GUS | SB DSP | OPL2 | OPL3 | MPU-401 | MPU-401 IRQ | Tandy 3-voice | CMS | serial mouse | joystick | CD-ROM |
+| --- | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: |
+| **GUS mode**   | ✅  | ❌      | ❌   | ❌   | ✅      | ❌          | ❌             | ❌               | ❌            | ✅       | ❌ |
+| **SB mode**    | ❌  | ✅      | ❌   | ✅   | ✅      | ❌          | ❌             | ❌               | ❌            | ✅       | ✅ |
+| **AdLib mode** | ❌  | ❌      | ✅   | ❌   | ✅      | ❌          | ❌             | ❌               | ✅            | ✅       | ❌ |
+| **MPU mode**   | ❌  | ❌      | ❌   | ❌   | ✅      | ✅          | ❌             | ❌               | ❌            | ✅       | ❌ |
+| **PSG mode**   | ❌  | ❌      | ❌   | ❌   | ✅      | ❌          | ✅             | ✅               | ✅            | ✅       | ❌ |
+| **USB mode**   | ❌  | ❌      | ❌   | ❌   | ✅      | ❌          | ❌             | ❌               | ✅            | ✅       | ✅ |
 
 # Gravis Ultrasound (GUS) mode
 
@@ -55,15 +55,43 @@ Pick a program from the [[Compatibility list]] page to run to put your PicoGUS t
 
 # Sound Blaster mode
 
-Sound Blaster 2.0 emulation mode can be selected with the `/mode sb` option in pgusinit. Most Sound Blaster and AdLib software will run. ADPCM is not supported, so Duke Nukem II will not have sampled audio without patching the game. Accuracy is not perfect, but is much better than SBOS... 😉
+Sound Blaster 16/Pro/2.0 emulation mode can be selected with the `/mode sb` option in pgusinit. Most Sound Blaster and AdLib software will run. ADPCM is not supported, so Duke Nukem II will not have sampled audio without patching the game. OPL3 emulation with the `dbopl` emulator is used in this mode. Accuracy is quite good by now, and supports Sound Blaster Pro (with proper stereo) and Sound Blaster 16 in most DOS games and Windows 95/98.
 
-At the recommended settings for Sound Blaster of port 220, DMA 1, and IRQ 5, set the following BLASTER environment variable:
+Because PicoGUS is an 8-bit card, it does not support high DMA for Sound Blaster 16 support. This is actually a mostly-supported configuration for SB16: several versions could be jumpered to disable high DMA, and the Creative Vibra 16X/16XV does not support high DMA at all. Almost all SB16-supporting software is fine working without high DMA, or configuring the same DMA channel for both low and high DMA.
 
-`SET BLASTER=A220 I5 D1 T3`
+## SB in DOS
+
+At the recommended settings for Sound Blaster on port 220, DMA 1, and IRQ 5, and MPU-401 on port 330, set the following BLASTER environment variable:
+
+`SET BLASTER=A220 I5 D1 H1 P330 T6`
+
+`pgusinit` with the `/sbenv` option will parse your `BLASTER` variable and set the DMA/IRQ registers on the PicoGUS. This should help some software detect the SB's resources, but isn't strictly necessary to do.
+
+## SB in Windows 95/98
+
+Use the Add New Hardware wizard and select "No, I want to select the hardware from a list."
+<img width="640" height="480" alt="Monitor_1_20260406-222110-928" src="https://github.com/user-attachments/assets/1ca30659-2273-4cc2-a01d-17a49464b485" />
+
+Select next until you get the option to select "Sound, video, and game controllers"
+<img width="640" height="480" alt="Monitor_1_20260406-222242-197" src="https://github.com/user-attachments/assets/52d1e7dc-6271-4586-9878-9f94dea959cd" />
+
+Select "Creative" and "Sound Blaster 16 or AWE-32 or compatible"<br>
+<img width="640" height="480" alt="Monitor_1_20260406-222301-064" src="https://github.com/user-attachments/assets/4476fc08-a87e-4032-9586-e0540e24a7ff" />
+
+Select next until you're asked if you want to shut your computer down now. Say "No"
+<img width="640" height="480" alt="Monitor_1_20260406-222332-196" src="https://github.com/user-attachments/assets/9e7d8f31-11e7-4f92-ab85-31b15212cde4" />
+
+In the Control Panel, select System, then Device Manager. Select the Sound Blaster 16 device and click Properties.
+<img width="640" height="480" alt="Monitor_1_20260406-222347-075" src="https://github.com/user-attachments/assets/fca862b6-7f2c-4a1e-886d-6de92a7b1c5b" />
+
+Go to the Properties tab and select setting based on Basic configuration 7. This configuration doesn't use high DMA but can use all of the other features of PicoGUS like OPL3 and MPU-401. The default values in this configuration should be OK, but double check that port 330 instead of 300 is selected.
+<img width="640" height="480" alt="Monitor_1_20260406-222403-626" src="https://github.com/user-attachments/assets/318f0edf-3b5b-4f06-bba3-e24e3f3c0afa" />
+
+Select OK and reboot.
 
 ## AdLib mode
 
-AdLib works great in Sound Blaster mode, but there's also a standalone AdLib mode that can be selected with the `/mode adlib` pgusinit option. Serial mouse emulation is available in AdLib mode but not Sound Blaster mode due to IRQ limitations (see below).
+AdLib works great in Sound Blaster mode, but there's also a standalone AdLib mode that can be selected with the `/mode adlib` pgusinit option. OPL2 is emulated in AdLib mode with the `emu8950` emulator which some may prefer to the `dbopl` emulator used in SB mode. Serial mouse emulation is available in AdLib mode but not Sound Blaster mode due to IRQ limitations (see below).
 
 # MPU-401 mode
 
