@@ -65,17 +65,18 @@ MSCDEX /D:MSCD000
 
 ### Windows 9x
 
-The Panasonic CD-ROM driver built into Windows 95 and 98 does not work with PicoGUS, but the [Creative Labs driver](https://picog.us/drivers/sbcddw95.zip) works. To install, open Control Panel and use the Add New Hardware wizard and say you want to select the hardware from a list. Select CD-ROM controllers, select Have Disk and find where you extracted the driver zip file. The driver is named "Creative MKE CD-ROM Drive"
+The MKEPanasonic CD-ROM driver built into Windows 95 and 98 is recommended and supported as of PicoGUS firmware v4.0.0. To install, open Control Panel and use the Add New Hardware wizard and say you want to select the hardware from a list. Select CD-ROM controllers: 
+<img width="640" height="480" alt="Monitor_1_20260406-222110-928" src="https://github.com/user-attachments/assets/f40be943-a6b4-499b-90cc-c7cf2c9f6b67" />
 
-<img src="https://github.com/user-attachments/assets/dd7c82fe-f4c0-401d-84ba-b7ddd1e98c36" width="66%">
+<img width="640" height="480" alt="Monitor_1_20260406-223009-269" src="https://github.com/user-attachments/assets/acd9d57c-ab2d-4cad-b68b-07985b14d68e" />
 
-<img src="https://github.com/user-attachments/assets/b50e79c8-f649-4c76-ad8e-1ee0a3b6e446" width="66%">
+Select "MKEPanasonic [Matsushita-Ko..." and "MKEPanasonic CD-ROM Drive".
+<img width="640" height="480" alt="Monitor_1_20260406-223017-980" src="https://github.com/user-attachments/assets/33cd1b31-042f-44b3-81d5-80d8e9117afb" />
 
-<img src="https://github.com/user-attachments/assets/80514128-666b-4111-860c-8987cef145b7" width="66%">
+After you have installed the driver, say no to the prompt to shut down your computer, because you will need to change the port configuration. Go into device manager and open the MKEPanasonic CD-ROM Drive and go to the Resources tab. There, change the IO port to 0250 - 0257 (or a different port range if you configured your PicoGUS to use a non-default CD interface port).
 
-After you have installed the driver, say no to the prompt to shut down your computer, because you will need to change the port configuration. Go into device manager and open the Panasonic CD-ROM interface and go to the Resources tab. There, change the IO port range to 250-253 (or a different port if you configured your PicoGUS to use a non-default CD interface port).
+<img width="640" height="480" alt="Monitor_1_20260406-223115-364" src="https://github.com/user-attachments/assets/952e43c0-25fb-42d9-905f-cbb3cecbeaab" />
 
-<img src="https://github.com/user-attachments/assets/16c6ea0d-36be-4586-9025-7b1fb9f03919" width="80%">
 
 # Known limitations
 
@@ -85,4 +86,4 @@ PicoGUS only supports FAT32-formatted USB drives. exFAT is not supported for per
 
 PicoGUS does not support XA/Mode 2 CD-ROM images.
 
-Using CD-ROM emulation in Sound Blaster mode really pushes the limits of the RP2040 microcontroller. While most games work great, in some games you may get stuttering playback. USB mode does not have this limitation (with the caveat that you'll need a separate sound card!).
+Using CD-ROM emulation in Sound Blaster mode really pushes the limits of the RP2040 microcontroller. CD-ROM drive speed is somewhat limited in SB mode, but USB mode does not have this limitation (with the caveat that you'll need a separate sound card!).
