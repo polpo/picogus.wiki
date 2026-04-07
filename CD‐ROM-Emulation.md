@@ -65,7 +65,7 @@ MSCDEX /D:MSCD000
 
 ### Windows 9x
 
-The MKEPanasonic CD-ROM driver built into Windows 95 and 98 is recommended and supported as of PicoGUS firmware v4.0.0. To install, open Control Panel and use the Add New Hardware wizard and say you want to select the hardware from a list. Select CD-ROM controllers: 
+The MKEPanasonic CD-ROM driver built into Windows 95 and 98 is recommended and supported as of PicoGUS firmware v4.0.0. To install, open Control Panel and use the Add New Hardware wizard and say you want to select the hardware from a list. Select CD-ROM controllers:
 <img width="640" height="480" alt="Monitor_1_20260406-222110-928" src="https://github.com/user-attachments/assets/f40be943-a6b4-499b-90cc-c7cf2c9f6b67" />
 
 <img width="640" height="480" alt="Monitor_1_20260406-223009-269" src="https://github.com/user-attachments/assets/acd9d57c-ab2d-4cad-b68b-07985b14d68e" />
