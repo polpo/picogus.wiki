@@ -55,7 +55,7 @@ Pick a program from the [[Compatibility list]] page to run to put your PicoGUS t
 
 # Sound Blaster mode
 
-Sound Blaster 16/Pro/2.0 emulation mode can be selected with the `/mode sb` option in pgusinit. Most Sound Blaster and AdLib software will run. ADPCM is not supported, so Duke Nukem II will not have sampled audio without patching the game. OPL3 emulation with the `dbopl` emulator is used in this mode. Accuracy is quite good by now, and supports Sound Blaster Pro (with proper stereo) and Sound Blaster 16 in most DOS games and Windows 95/98.
+Sound Blaster 16/Pro/2.0 emulation mode can be selected with the `/mode sb` option in pgusinit. Most Sound Blaster and AdLib software will run. ADPCM *is* supported as of Firmware v4.1.0. OPL3 emulation with the `dbopl` emulator is used in this mode. Accuracy is quite good by now, and supports Sound Blaster Pro (with proper stereo) and Sound Blaster 16 in most DOS games and Windows 95/98.
 
 Because PicoGUS is an 8-bit card, it does not support high DMA for Sound Blaster 16 support. This is actually a mostly-supported configuration for SB16: several versions could be jumpered to disable high DMA, and the Creative Vibra 16X/16XV does not support high DMA at all. Almost all SB16-supporting software is fine working without high DMA, or configuring the same DMA channel for both low and high DMA.
 
