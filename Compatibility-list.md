@@ -156,11 +156,11 @@ Most SB or AdLib supporting games work, but there are a few with issues or need 
 | Status | Name | Notes |
 |---|---|---|
 | 🟢 | 688 Attack Sub | Requires `/oplwait` pgusinit option on fast machines |
+| 🟢 | Duke Nukem II | ADPCM is supported as of Firmware v4.1.0 |
+| 🟢 | Tyrian | SB detection works |
+| 🟢 | mental surgery by Future Crew | This and other STMIK productions work correctly |
+| 🟢 | Dig It! | Detection works correctly |
 | ⚠️ | EdLib | Some instruments are "crunchy" sounding |
-| 🛑 | Duke Nukem II | ADPCM is not currently supported |
-| 🛑 | Tyrian | Fails to initialize the SB |
-| 🛑 | Dig It! | Fails to detect the SB or AdLib |
-| 🛑 | mental surgery by Future Crew | This and other STMIK productions fail to detect or hang |
 
 # MPU-401
 
